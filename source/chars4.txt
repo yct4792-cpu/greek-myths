@@ -1,0 +1,96 @@
+// House of Atreus
+pelops|Pelops|珀罗普斯|Πέλοψ|he|He gave the Peloponnese its name|伯罗奔尼撒之名的由来|Cut up by his father as a meal for the gods and put back together with an ivory shoulder. He won his bride in a rigged chariot race.|被父亲切碎宴请诸神，后来复活，换上象牙肩膀。他在一场作弊的战车赛中赢得新娘。||horse
+hippodamia|Hippodamia|希波达弥亚|Ἱπποδάμεια|ro|The bride won by a chariot race|战车赛赢来的新娘|Daughter of Oenomaus and mother of Atreus and Thyestes.|俄诺玛俄斯之女，阿特柔斯与梯厄斯忒斯之母。||wheel
+oenomaus|Oenomaus|俄诺玛俄斯|Οἰνόμαος|ro|The king who raced suitors to death|与求婚者赛车夺命的国王|King of Pisa, son of Ares. He speared every suitor he overtook, until his axle pins were changed for wax.|比萨国王，阿瑞斯之子。追上求婚者便将其刺死，直到车轴销钉被换成蜡。||wheel
+myrtilus|Myrtilus|密耳提罗斯|Μυρτίλος|mo|The cheated charioteer|被出卖的驭手|Son of Hermes. He fixed the race for Pelops, was thrown into the sea instead of paid, and cursed the family.|赫耳墨斯之子。他帮珀罗普斯作弊，却被推入海中，临死诅咒了整个家族。||wheel
+chrysippus|Chrysippus|克律西波斯|Χρύσιππος|ro|The kidnapped boy|被劫走的少年|Son of Pelops and a nymph. Laius carried him off, and he died young.|珀罗普斯与仙女之子，被拉伊俄斯劫走，早夭。||tear
+atreus|Atreus|阿特柔斯|Ἀτρεύς|ro|King of Mycenae|迈锡尼国王|He served his brother a meal made from his brother's children.|他用弟弟的孩子做成宴席，端给弟弟吃。||crown
+thyestes|Thyestes|梯厄斯忒斯|Θυέστης|ro|The brother who ate his children|吃下亲生孩子的弟弟|He seduced his brother's wife, lost everything, and had a son, Aegisthus, to take revenge.|他引诱兄长之妻，失去一切，后生下埃癸斯托斯来复仇。||crown
+aerope|Aerope|埃洛珀|Ἀερόπη|ro|Unfaithful queen|不忠的王后|Granddaughter of Minos. She gave the golden lamb, the sign of kingship, to her lover Thyestes.|弥诺斯的孙女。她把象征王权的金羊羔交给情人梯厄斯忒斯。||fleece
+pelopia|Pelopia|珀罗庇亚|Πελόπεια|ro|Mother of Aegisthus|埃癸斯托斯之母|Daughter of Thyestes, raped by a masked man whose sword later showed that he was her father.|梯厄斯忒斯之女，被蒙面人强暴，后来凭剑认出那人竟是自己的父亲。||sword
+aegisthus|Aegisthus|埃癸斯托斯|Αἴγισθος|ro|Lover of Clytemnestra|克吕泰涅斯特拉的情人|He was born for revenge, and helped to kill Agamemnon.|他为复仇而生，参与杀害阿伽门农。||sword
+agamemnon|Agamemnon|阿伽门农|Ἀγαμέμνων|ro|Commander of the Greeks at Troy|特洛伊战争希腊联军统帅|King of Mycenae. He sacrificed his daughter for a wind, quarrelled with Achilles, took Troy, and was murdered on the day he came home.|迈锡尼国王。他为求顺风献祭女儿，与阿喀琉斯争吵，攻下特洛伊，却在归家当天被杀。||crown
+menelaus|Menelaus|墨涅拉俄斯|Μενέλαος|ro|King of Sparta, husband of Helen|斯巴达国王，海伦之夫|His wife's flight to Troy began the war. After ten years he took her back and lived with her in peace.|妻子去了特洛伊，战争由此开始。十年后他带回海伦，从此平静生活。||shield
+clytemnestra|Clytemnestra|克吕泰涅斯特拉|Κλυταιμνήστρα|ro|She killed Agamemnon|杀死阿伽门农的王后|Sister of Helen. She never forgave the killing of Iphigenia, ruled Mycenae for ten years, and was killed by her own son.|海伦的姐妹。她始终没有原谅献祭伊菲革涅亚之事，统治迈锡尼十年，最后死于亲生儿子之手。||axe
+iphigenia|Iphigenia|伊菲革涅亚|Ἰφιγένεια|ro|Sacrificed for a wind|为求顺风而被献祭的女儿|Told that she was to marry Achilles, she was brought to the altar instead. In many versions Artemis puts a deer in her place.|她以为要嫁给阿喀琉斯，却被带上祭坛。许多版本中，阿尔忒弥斯用一只鹿换下了她。||stag
+electra|Electra|厄勒克特拉|Ἠλέκτρα|ro|She waited for revenge|等待复仇的女儿|Daughter of Agamemnon. She saved her little brother and kept her father's memory alive.|阿伽门农之女。她救出年幼的弟弟，始终不忘父仇。||jug
+chrysothemis|Chrysothemis|克律索忒弥斯|Χρυσόθεμις|ro|The sister who gave in|选择顺从的姐妹|In Sophocles she agrees with Electra but is not willing to act.|在索福克勒斯剧中，她认同厄勒克特拉，却不愿行动。||jug
+orestes|Orestes|俄瑞斯忒斯|Ὀρέστης|ro|He avenged his father on his mother|为父弑母的儿子|Hunted by the Furies, he was tried in Athens and set free by one vote.|他被复仇女神追逐，在雅典受审，以平票获释。||sword
+pylades|Pylades|皮拉得斯|Πυλάδης|ro|The faithful friend|忠诚的朋友|Cousin of Orestes. He speaks only three lines in Aeschylus, and they decide everything.|俄瑞斯忒斯的表兄弟。在埃斯库罗斯剧中他只说了三行台词，却决定了一切。||shield
+hermione|Hermione|赫耳弥俄涅|Ἑρμιόνη|ro|Daughter of Helen|海伦之女|Promised to Orestes, married to Neoptolemus, and in the end wife of Orestes.|原许配俄瑞斯忒斯，后嫁涅俄普托勒摩斯，最终成为俄瑞斯忒斯之妻。||necklace
+// Sparta
+tyndareus|Tyndareus|廷达瑞俄斯|Τυνδάρεως|ro|King of Sparta|斯巴达国王|Husband of Leda. On the advice of Odysseus he made all of Helen's suitors swear to protect the winner.|勒达之夫。他听从奥德修斯的建议，让所有求婚者发誓保护胜出者。||crown
+icarius|Icarius|伊卡里俄斯|Ἰκάριος|ro|Father of Penelope|珀涅罗珀之父|Brother of Tyndareus. He begged his daughter not to leave home with Odysseus.|廷达瑞俄斯的兄弟。他曾恳求女儿不要随奥德修斯离家。||crown
+helen|Helen|海伦|Ἑλένη|ro|The face behind the Trojan War|引发特洛伊战争的美人|Daughter of Zeus and Leda. Did she choose to go, was she carried off, or was she never at Troy at all? The Greeks told all three.|宙斯与勒达之女。她是自愿离开、被人劫走，还是根本没到过特洛伊？三种说法希腊人都讲过。||swan
+// Troy
+dardanus|Dardanus|达耳达诺斯|Δάρδανος|ro|Ancestor of the Trojans|特洛伊人的祖先|Son of Zeus and Electra the Pleiad.|宙斯与七姐妹之一厄勒克特拉之子。||crown
+erichthonius_t|Erichthonius of Dardania|厄里克托尼俄斯（达耳达尼亚）|Ἐριχθόνιος|ro|The richest of men|最富有的人|He owned three thousand mares, and the north wind fathered foals on them.|他拥有三千匹母马，北风曾与它们生下神驹。||horse
+tros|Tros|特洛斯|Τρώς|ro|He gave the Trojans their name|特洛伊人之名的由来|Father of Ilus, Assaracus and Ganymede.|伊罗斯、阿萨拉科斯与伽倪墨得斯之父。||crown
+ilus|Ilus|伊罗斯|Ἶλος|ro|Founder of Ilion|伊利昂的建立者|He followed a spotted cow and built Troy where she lay down.|他跟着一头花牛，在牛卧倒之处建起特洛伊。||wall
+assaracus|Assaracus|阿萨拉科斯|Ἀσσάρακος|ro|Ancestor of Aeneas|埃涅阿斯的祖先|Brother of Ilus.|伊罗斯的兄弟。||crown
+capys|Capys|卡皮斯|Κάπυς|ro|Grandfather of Aeneas|埃涅阿斯的祖父|Father of Anchises.|安喀塞斯之父。||crown
+anchises|Anchises|安喀塞斯|Ἀγχίσης|ro|Loved by Aphrodite|阿佛洛狄忒所爱的凡人|Father of Aeneas, who carried him out of burning Troy on his back.|埃涅阿斯之父，特洛伊陷落时由儿子背出火城。||dove
+laomedon|Laomedon|拉俄墨冬|Λαομέδων|ro|The king who never paid|从不付报酬的国王|He cheated Poseidon and Apollo, who built his walls, and then Heracles, who saved his daughter.|他先欺骗为他筑城的波塞冬与阿波罗，又欺骗救他女儿的赫拉克勒斯。||wall
+hesione|Hesione|赫西俄涅|Ἡσιόνη|ro|The first Trojan princess taken by Greeks|首位被希腊人带走的特洛伊公主|Rescued from a sea monster by Heracles and later given to Telamon.|被赫拉克勒斯从海怪口中救出，后来被赐给忒拉蒙。||serpent
+priam|Priam|普里阿摩斯|Πρίαμος|ro|Last king of Troy|特洛伊末代国王|Father of fifty sons. He went alone at night to kiss the hands that had killed his son.|五十个儿子的父亲。他夜里独自去亲吻那双杀死他儿子的手。||crown
+hecuba|Hecuba|赫卡柏|Ἑκάβη|ro|Queen of Troy|特洛伊王后|She lost nearly every child she had, and took a terrible revenge for the youngest.|她几乎失去所有孩子，并为最小的儿子做出可怕的复仇。||hound
+hector|Hector|赫克托耳|Ἕκτωρ|he|Defender of Troy|特洛伊的守护者|The best of the Trojans, a good husband and father who knew that his city would fall.|特洛伊最优秀的战士，也是好丈夫、好父亲，明知城将陷落仍坚守。||helm
+paris|Paris|帕里斯|Πάρις|ro|He chose Aphrodite|选择阿佛洛狄忒的王子|Left on a mountain as a baby because of a dream, he became a shepherd, judged three goddesses and took Helen. Also called Alexander.|因母亲的噩梦而出生即被弃于山中，成为牧人，评判三位女神，带走海伦。又名亚历山大。||apple
+cassandra|Cassandra|卡珊德拉|Κασσάνδρα|ro|The prophet nobody believed|无人相信的先知|Apollo gave her prophecy, and when she refused him he took away belief.|阿波罗赐她预言之力，被她拒绝后，又让无人相信她。||eye
+helenus|Helenus|赫勒诺斯|Ἕλενος|ro|Trojan seer|特洛伊先知|Twin of Cassandra. Captured by the Greeks, he told them how Troy could be taken.|卡珊德拉的孪生兄弟。被俘后，他说出攻破特洛伊的方法。||eye
+deiphobus|Deiphobus|得伊福玻斯|Δηίφοβος|he|Helen's last Trojan husband|海伦最后一位特洛伊丈夫|He married Helen after Paris died and was killed by Menelaus on the last night.|帕里斯死后他娶了海伦，城破之夜被墨涅拉俄斯杀死。||sword
+troilus|Troilus|特洛伊罗斯|Τρωΐλος|ro|The boy whose death doomed Troy|其死注定特洛伊灭亡的少年|Killed by Achilles at a fountain. The love story with Cressida is medieval.|在泉边被阿喀琉斯杀死。他与克瑞西达的爱情故事是中世纪才有的。||horse
+polyxena|Polyxena|波吕克塞娜|Πολυξένη|ro|Sacrificed at Achilles' grave|在阿喀琉斯墓前被献祭|Youngest daughter of Priam. She chose to die standing and free.|普里阿摩斯的小女儿。她选择站着、自由地赴死。||jug
+polydorus|Polydorus|波吕多洛斯|Πολύδωρος|ro|Killed for gold|因黄金被害的幼子|Youngest son of Priam, sent away for safety and murdered by his host. In the Iliad it is Achilles who kills him.|普里阿摩斯的幼子，被送到外地避难，却死于东道主之手。《伊利亚特》则说他死于阿喀琉斯之手。||tear
+andromache|Andromache|安德洛玛刻|Ἀνδρομάχη|ro|Wife of Hector|赫克托耳之妻|Achilles killed her father and seven brothers, then her husband. She was given to his son as a slave.|阿喀琉斯杀死她的父亲、七个兄弟和丈夫，她又被分给他的儿子为奴。||tear
+astyanax|Astyanax|阿斯提阿那克斯|Ἀστυάναξ|ro|Baby son of Hector|赫克托耳的幼子|He was afraid of his father's helmet. He was thrown from the walls when Troy fell.|他曾被父亲的头盔吓哭。特洛伊陷落时，他被从城墙上抛下。||helm
+creusa_t|Creusa of Troy|克瑞乌萨（特洛伊）|Κρέουσα|ro|First wife of Aeneas|埃涅阿斯的第一任妻子|Daughter of Priam, lost in the burning city.|普里阿摩斯之女，在燃烧的城中失散。||fire
+oenone|Oenone|俄诺涅|Οἰνώνη|ny|Paris' first wife|帕里斯的第一任妻子|A nymph of Mount Ida with the gift of healing. She refused to heal him, then regretted it.|伊达山仙女，精通医术。她拒绝救治帕里斯，随后又后悔。||flower
+laocoon|Laocoon|拉奥孔|Λαοκόων|mo|He warned against the horse|警告木马的祭司|A priest who distrusted the gift. Sea serpents killed him and his sons.|怀疑木马的祭司，与儿子一同被海蛇缠死。||serpent
+memnon|Memnon|门农|Μέμνων|he|King of the Ethiopians|埃塞俄比亚国王|Son of Dawn, killed by Achilles. The dew is his mother's tears.|黎明女神之子，被阿喀琉斯所杀。露水就是他母亲的泪。||sun
+penthesilea|Penthesilea|彭忒西勒亚|Πενθεσίλεια|he|Amazon queen at Troy|特洛伊战场上的亚马逊女王|Daughter of Ares. Achilles killed her, and fell in love as he took off her helmet.|阿瑞斯之女。阿喀琉斯杀死她，摘下她的头盔时却爱上了她。||shield
+rhesus|Rhesus|瑞索斯|Ῥῆσος|ro|King with the white horses|拥有白马的国王|A Thracian ally of Troy killed asleep on his first night there.|特洛伊的色雷斯盟友，抵达的第一夜便在睡梦中被杀。||horse
+pandarus|Pandarus|潘达洛斯|Πάνδαρος|he|He broke the truce|破坏停战的弓手|A Lycian archer whom Athena talked into shooting Menelaus.|吕喀亚弓箭手，受雅典娜怂恿射伤墨涅拉俄斯。||bow
+// Greeks at Troy
+aeacus|Aeacus|埃阿科斯|Αἰακός|ro|The most just of men|最公正的人|Son of Zeus and Aegina. His people were made out of ants, and after death he keeps the keys of Hades.|宙斯与埃癸娜之子。他的臣民由蚂蚁变成，死后他掌管冥界的钥匙。||scales
+aegina|Aegina|埃癸娜|Αἴγινα|ny|She gave the island its name|埃癸娜岛之名的由来|Daughter of the river Asopus, carried off by Zeus. Sisyphus told her father where she was.|河神阿索波斯之女，被宙斯掳走。西西弗斯向她父亲泄露了去向。||wave
+peleus|Peleus|珀琉斯|Πηλεύς|he|Father of Achilles|阿喀琉斯之父|He held on to Thetis through every change of shape. All the gods came to his wedding.|不管忒提斯如何变形他都紧抱不放。众神都来参加他的婚礼。||sword
+telamon|Telamon|忒拉蒙|Τελαμών|he|Father of Ajax and Teucer|埃阿斯与透克洛斯之父|Brother of Peleus. He was first over the wall when Heracles sacked Troy.|珀琉斯的兄弟。赫拉克勒斯攻打特洛伊时，他最先登城。||shield
+achilles|Achilles|阿喀琉斯|Ἀχιλλεύς|he|The best of the Greeks|希腊第一勇士|Given the choice between a long quiet life and a short famous one, he chose fame. His anger is the subject of the Iliad. The story of his heel is found only in later writers.|他可以选择平静长寿或短暂而荣耀，他选了荣耀。他的愤怒是《伊利亚特》的主题。脚踵的故事只见于较晚的作家。||spear
+patroclus|Patroclus|帕特洛克罗斯|Πάτροκλος|he|Achilles' closest companion|阿喀琉斯最亲密的伙伴|He went out in Achilles' armour and did not come back. Homer calls them companions; many later Greeks saw them as lovers.|他穿上阿喀琉斯的铠甲出战，再也没有回来。荷马称两人为伙伴，后来许多希腊人视他们为恋人。||shield
+neoptolemus|Neoptolemus|涅俄普托勒摩斯|Νεοπτόλεμος|he|Son of Achilles|阿喀琉斯之子|Also called Pyrrhus. He killed old Priam at an altar.|又名皮洛斯。他在祭坛上杀死年迈的普里阿摩斯。||spear
+deidamia|Deidamia|得伊达弥亚|Δηιδάμεια|ro|Princess of Scyros|斯库罗斯公主|She fell in love with Achilles while he was hidden among the girls.|阿喀琉斯男扮女装藏身宫中时，她爱上了他。||robe
+lycomedes|Lycomedes|吕科墨得斯|Λυκομήδης|ro|King of Scyros|斯库罗斯国王|He hid Achilles, and is also said to have pushed Theseus off a cliff.|他曾藏匿阿喀琉斯，据说也把忒修斯推下悬崖。||crown
+ajax|Ajax the Great|大埃阿斯|Αἴας|he|The wall of the Greeks|希腊人的铁壁|Second only to Achilles. He lost Achilles' armour to Odysseus and could not live with the shame.|仅次于阿喀琉斯。他争夺阿喀琉斯的铠甲输给奥德修斯，无法承受耻辱而自尽。||shield
+ajax_l|Ajax the Lesser|小埃阿斯|Αἴας ὁ Λοκρός|he|His crime wrecked the fleet|以罪行毁掉舰队的人|He dragged Cassandra from Athena's altar, and Athena sent the storm.|他把卡珊德拉从雅典娜祭坛上拖走，雅典娜因此降下风暴。||ship
+teucer|Teucer|透克洛斯|Τεῦκρος|he|Archer, half-brother of Ajax|弓箭手，埃阿斯的异母弟|He shot from behind his brother's shield. His mother was a Trojan princess.|他躲在哥哥的大盾后放箭，母亲是特洛伊公主。||bow
+diomedes|Diomedes|狄俄墨得斯|Διομήδης|he|He wounded two gods in one day|一日之内刺伤两位神|Son of Tydeus, king of Argos and Athena's favourite in battle.|堤丢斯之子，阿耳戈斯国王，雅典娜在战场上的宠儿。||spear
+nestor|Nestor|涅斯托耳|Νέστωρ|ro|The old adviser|年迈的智者|King of Pylos, who has seen three generations and has a story for every occasion.|皮洛斯国王，历经三代人，凡事都有故事可讲。||cup
+antilochus|Antilochus|安提罗科斯|Ἀντίλοχος|he|He died saving his father|为救父而死|Son of Nestor. He told Achilles that Patroclus was dead.|涅斯托耳之子。是他把帕特洛克罗斯的死讯告诉阿喀琉斯。||spear
+philoctetes|Philoctetes|菲罗克忒忒斯|Φιλοκτήτης|he|The wounded archer|受伤的神箭手|He owned Heracles' bow. The Greeks left him on an island for ten years because of the smell of his wound, and then needed him.|他拥有赫拉克勒斯的弓。希腊人因他伤口恶臭把他丢在荒岛十年，后来又不得不求他。||bow
+calchas|Calchas|卡尔卡斯|Κάλχας|mo|Seer of the Greek army|希腊军中的先知|He asked for Iphigenia, and named Agamemnon as the cause of the plague.|他要求献祭伊菲革涅亚，也指出阿伽门农是瘟疫的起因。||bird
+palamedes|Palamedes|帕拉墨得斯|Παλαμήδης|he|Too clever for Odysseus|连奥德修斯都嫉恨的聪明人|He exposed Odysseus' fake madness, and was later framed as a traitor and stoned.|他揭穿奥德修斯装疯，后来被诬陷通敌，遭乱石砸死。||letter
+protesilaus|Protesilaus|普洛忒西拉俄斯|Πρωτεσίλαος|he|First ashore, first to die|第一个登陆，第一个阵亡|His wife Laodamia was given three hours with his ghost.|妻子拉俄达弥亚获准与他的亡魂相聚三小时。||ship
+briseis|Briseis|布里塞伊斯|Βρισηίς|ro|The prize in the quarrel|争吵中的战利品|A captive given to Achilles and taken away by Agamemnon. She is given one speech in the Iliad, a lament for Patroclus.|被分给阿喀琉斯、又被阿伽门农夺走的女俘。她在《伊利亚特》中有一段哀悼帕特洛克罗斯的话。||tear
+chryseis|Chryseis|克律塞伊斯|Χρυσηίς|mo|The priest's daughter|祭司之女|Agamemnon refused to give her back to her father, so Apollo sent a plague.|阿伽门农拒绝把她还给父亲，阿波罗因此降下瘟疫。||lyre
+sinon|Sinon|西农|Σίνων|mo|The liar at the gates|城门前的骗子|He pretended that he had been left behind, and talked the Trojans into taking the horse.|他假装被同伴遗弃，说服特洛伊人把木马拖进城。||woodhorse
+epeius|Epeius|厄珀俄斯|Ἐπειός|mo|Builder of the wooden horse|木马的建造者|A poor soldier but a good boxer and carpenter.|打仗平平，却是优秀的拳手和木匠。||woodhorse
+// Ithaca and the voyage
+autolycus|Autolycus|奥托吕科斯|Αὐτόλυκος|mo|Prince of thieves|盗贼之王|Son of Hermes and grandfather of Odysseus, whom he named.|赫耳墨斯之子，奥德修斯的外祖父，也为他取名。||wingfoot
+laertes|Laertes|拉厄耳忒斯|Λαέρτης|ro|Father of Odysseus|奥德修斯之父|He worked in his orchard in rags until his son came home.|他衣衫褴褛地在果园劳作，直到儿子归来。||tree
+anticlea|Anticlea|安提克勒亚|Ἀντίκλεια|ro|Mother of Odysseus|奥德修斯之母|She died of longing for him. He met her ghost and tried three times to hold her.|她因思念儿子而死。他在冥界见到她的亡魂，三次想拥抱都落空。||tear
+odysseus|Odysseus|奥德修斯|Ὀδυσσεύς|he|The man of many turns|足智多谋的英雄|King of Ithaca, planner of the wooden horse. It took him ten years to win the war and ten more to get home. The Romans called him Ulysses.|伊塔刻国王，木马计的策划者。打仗十年，回家又用了十年。罗马人称他为尤利西斯。|Ulysses|ship
+penelope|Penelope|珀涅罗珀|Πηνελόπεια|ro|She wove by day and unpicked by night|日织夜拆的王后|She kept a hundred and eight suitors waiting for years, and tested her own husband with the secret of their bed.|她让一百零八名求婚者苦等多年，又以婚床的秘密考验丈夫。||loom
+telemachus|Telemachus|忒勒马科斯|Τηλέμαχος|ro|The son who grew up waiting|在等待中长大的儿子|A baby when his father left and a man when he returned.|父亲离开时他还是婴儿，归来时已长大成人。||spear
+circe|Circe|喀耳刻|Κίρκη|go|She turned men into pigs|把人变成猪的女神|Daughter of the Sun, on the island of Aeaea. Once Odysseus stood up to her she became his best adviser.|太阳神之女，住在埃埃亚岛。奥德修斯不受她的魔法所制后，她成了他最好的顾问。||cauldron
+telegonus|Telegonus|忒勒戈诺斯|Τηλέγονος|he|The son who killed Odysseus by mistake|误杀奥德修斯的儿子|Son of Circe. In a lost poem he killed his father with a spear tipped with a stingray spine.|喀耳刻之子。在一部失传的史诗中，他用装有刺鳐毒刺的矛误杀父亲。||spear
+nausicaa|Nausicaa|瑙西卡亚|Ναυσικάα|ro|Princess of the Phaeacians|费阿刻斯公主|She was playing ball by the river when a naked stranger crawled out of the bushes.|她在河边玩球时，一个赤身的陌生人从灌木丛中爬了出来。||ball
+alcinous|Alcinous and Arete|阿尔喀诺俄斯与阿瑞忒|Ἀλκίνοος, Ἀρήτη|ro|King and queen of the Phaeacians|费阿刻斯国王与王后|Perfect hosts. They sheltered Jason and Medea too, and gave Odysseus a ship home.|完美的东道主。他们也曾庇护伊阿宋与美狄亚，并送奥德修斯乘船回家。||ship
+eumaeus|Eumaeus|欧迈俄斯|Εὔμαιος|mo|The loyal swineherd|忠诚的牧猪人|A kidnapped prince sold as a slave. Homer speaks to him directly as "you".|被拐卖为奴的王子。荷马在诗中直接以“你”称呼他。||boar
+eurycleia|Eurycleia|欧律克勒亚|Εὐρύκλεια|mo|The old nurse|老乳母|She knew Odysseus by the scar on his leg.|她凭腿上的伤疤认出奥德修斯。||jug
+antinous|Antinous and Eurymachus|安提诺俄斯与欧律马科斯|Ἀντίνοος, Εὐρύμαχος|mo|Leaders of the suitors|求婚者的首领|One open bully and one smooth liar. They are the first two to die.|一个公开霸道，一个巧言善骗，两人最先被杀。||cup
+elpenor|Elpenor|厄尔珀诺耳|Ἐλπήνωρ|mo|He fell off the roof|从屋顶摔下的船员|The youngest of the crew, who died unnoticed and asked for a proper grave.|最年轻的船员，死时无人察觉，后来请求得到安葬。||tear
+eurylochus|Eurylochus|欧律罗科斯|Εὐρύλοχος|mo|The officer who argued|总是争辩的副手|He escaped Circe, then persuaded the crew to eat the cattle of the Sun.|他逃过喀耳刻的魔法，后来却怂恿船员吃掉太阳神的牛。||cow
+aeneas|Aeneas|埃涅阿斯|Αἰνείας|he|From Troy to Italy|从特洛伊到意大利|Son of Aphrodite. The Romans made him their ancestor.|阿佛洛狄忒之子，罗马人尊他为祖先。|Aeneas|ship
+ascanius|Ascanius|阿斯卡尼俄斯|Ἀσκάνιος|ro|Son of Aeneas|埃涅阿斯之子|Also called Iulus. The family of Julius Caesar claimed descent from him.|又名尤路斯。尤利乌斯·恺撒的家族自称是他的后代。|Iulus|crown
+dido|Dido|狄多|Διδώ|ro|Queen of Carthage|迦太基女王|She built a great city, loved Aeneas, and died on a pyre when he sailed away. Her story is mainly Roman.|她建立了伟大的城市，爱上埃涅阿斯，他离去后在火堆上自尽。她的故事主要出自罗马。||fire

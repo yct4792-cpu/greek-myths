@@ -1,0 +1,92 @@
+// monsters and strange beings
+typhon|Typhon|堤丰|Τυφῶν|mb|The storm giant|风暴巨怪|Last child of Earth, with a hundred snake heads that roared like every animal at once. He nearly beat Zeus, and now lies under Mount Etna.|大地最后的孩子，一百个蛇头同时发出百兽之吼。他险些打败宙斯，如今被压在埃特纳火山之下。||serpent
+echidna|Echidna|厄喀德那|Ἔχιδνα|mb|Mother of monsters|众怪之母|Half beautiful woman, half snake. With Typhon she is mother of Cerberus, the Hydra, the Chimera and more.|半身美女、半身巨蛇。她与堤丰生下刻耳柏洛斯、许德拉、喀迈拉等怪物。||snake
+giants|The Giants|巨人族|Γίγαντες|mb|Earth's army against Olympus|大地派来攻打奥林匹斯的大军|Born from Earth and the blood of Uranus. Among them are Alcyoneus, Porphyrion and Enceladus. They could be killed only if a mortal fought beside the gods, which is why Heracles was needed.|由大地与乌拉诺斯的血所生，其中有阿尔库俄纽斯、波耳费里翁和恩刻拉多斯。只有凡人与神并肩作战才能杀死他们，因此需要赫拉克勒斯。||fist
+gorgons|Stheno and Euryale|斯忒诺与欧律阿勒|Σθεννώ, Εὐρυάλη|mb|The two immortal Gorgons|两位不死的戈耳工|Medusa's sisters, who cannot die. They chased Perseus after he killed her.|美杜莎的姐妹，拥有不死之身。珀耳修斯杀死美杜莎后，她们一路追赶。||medusa
+medusa|Medusa|美杜莎|Μέδουσα|mb|The Gorgon who could die|唯一会死的戈耳工|One look at her face turned people to stone. In early poems she was born a monster. In Ovid she was a beautiful woman whom Neptune raped in Minerva's temple, and it was she who was punished for it. Pegasus sprang from her neck.|看到她的脸就会化为石头。早期诗歌说她生来是怪物；奥维德则说她原是美女，在密涅瓦神庙中遭海神强暴，受罚的却是她。珀伽索斯从她的颈中跃出。||medusa
+graeae|The Grey Sisters|格赖埃三姐妹|Γραῖαι|mb|Three sisters with one eye|共用一只眼的姐妹|Grey-haired from birth, sharing one eye and one tooth. Perseus stole both to make them talk.|生来白发，共用一只眼和一颗牙。珀耳修斯把两样都抢走，逼她们开口。||eye
+pegasus|Pegasus|珀伽索斯|Πήγασος|mb|The winged horse|飞马|Born from Medusa's blood, tamed by Bellerophon with Athena's golden bridle. He now carries thunderbolts for Zeus.|从美杜莎的血中诞生，被柏勒洛丰用雅典娜的金辔头驯服，如今为宙斯运送雷霆。||pegasus
+chrysaor|Chrysaor|克律萨俄耳|Χρυσάωρ|mb|Golden Sword, brother of Pegasus|“金剑”，飞马的兄弟|Born beside Pegasus from Medusa's neck. Father of the three-bodied Geryon.|与珀伽索斯一同从美杜莎颈中诞生，是三身怪革律翁的父亲。||sword
+geryon|Geryon|革律翁|Γηρυών|mb|Three-bodied herdsman|三身巨人牧主|He kept red cattle on an island in the far west. Heracles killed him for them in the tenth labour.|在极西的岛上放养红牛。赫拉克勒斯在第十项任务中为夺牛将他杀死。||bull
+cerberus|Cerberus|刻耳柏洛斯|Κέρβερος|mb|Hound of Hades|冥界看门犬|Usually shown with three heads. He lets everyone in and nobody out. Heracles dragged him up to daylight.|通常有三个头。他放所有人进来，却不让任何人出去。赫拉克勒斯曾把他拖到阳光下。||hound
+hydra|The Hydra|许德拉|Ὕδρα|mb|Many-headed water snake|多头水蛇|Cut off one head and two grow back. Heracles won by burning each neck.|砍掉一个头便长出两个。赫拉克勒斯靠火烧断颈取胜。||serpent
+chimera|The Chimera|喀迈拉|Χίμαιρα|mb|Lion, goat and snake|狮、羊、蛇合体的怪物|A fire-breathing beast with a lion's front, a goat's middle and a snake's tail. Bellerophon shot it from the air.|狮头、羊身、蛇尾，口喷烈火。柏勒洛丰从空中将它射杀。||lion
+sphinx|The Sphinx|斯芬克斯|Σφίγξ|mb|The riddler of Thebes|忒拜的出谜者|A lion's body, a woman's head and wings. She killed everyone who failed her riddle until Oedipus answered it.|狮身、女人头、长着翅膀。她杀死每个答不出谜语的人，直到俄狄浦斯答对。||lion
+nemeanlion|The Nemean Lion|涅墨亚狮子|Λέων τῆς Νεμέας|mb|The lion no weapon could cut|刀枪不入的狮子|Heracles strangled it in his first labour and wore its skin ever after.|赫拉克勒斯在第一项任务中将它扼死，从此披着它的皮。||lion
+harpies|The Harpies|哈耳庇厄|Ἅρπυιαι|mb|Snatchers|掠夺者|Winged women who snatch things away. They stole or fouled the food of blind Phineus until the sons of the north wind chased them off.|长翅膀的女怪，专门抢夺东西。她们抢走或弄脏盲先知菲纽斯的食物，直到北风之子把她们赶走。||wing
+sirens|The Sirens|塞壬|Σειρῆνες|mb|Singers of a deadly song|唱着致命歌声的女妖|Half woman, half bird in Greek art, not mermaids. Orpheus drowned out their song, and Odysseus listened tied to a mast.|在希腊艺术中是半人半鸟，而不是美人鱼。俄耳甫斯用琴声盖过她们，奥德修斯则绑在桅杆上听完。||wing
+scylla|Scylla|斯库拉|Σκύλλα|mb|Six-headed cliff monster|悬崖上的六头怪|She grabbed six of Odysseus' men at once. Later writers say she was a lovely girl changed by Circe out of jealousy.|她一次抓走奥德修斯六名船员。后来的作家说她原是美丽少女，因喀耳刻嫉妒而变成怪物。||serpent
+charybdis|Charybdis|卡律布狄斯|Χάρυβδις|mb|The whirlpool|大漩涡|She swallows the sea three times a day, opposite Scylla.|她在斯库拉对面，每天三次吞吐海水。||wave
+polyphemus|Polyphemus|波吕斐摩斯|Πολύφημος|mb|The Cyclops blinded by Odysseus|被奥德修斯刺瞎的独眼巨人|A shepherd giant who ate six of Odysseus' men. His prayer to his father Poseidon caused all the later trouble.|吃掉奥德修斯六名同伴的牧羊巨人。他向父亲波塞冬的祈祷，引来了后来所有的灾难。||eye
+minotaur|The Minotaur|弥诺陶洛斯|Μινώταυρος|mb|Bull-headed man of the Labyrinth|迷宫中的牛头人|His real name was Asterius, the starry one. Born to Pasiphae and a bull, he was hidden in a maze and fed on young Athenians until Theseus came.|他本名阿斯忒里俄斯，意为“星辰”。帕西淮与公牛所生，被藏在迷宫里，以雅典少年为食，直到忒修斯到来。||bull
+cretanbull|The Cretan Bull|克里特公牛|Ταῦρος Κρής|mb|Poseidon's gift to Minos|波塞冬送给弥诺斯的公牛|A bull sent from the sea to be sacrificed. Minos kept it, and paid for that. Heracles caught it, and Theseus killed it at Marathon.|从海中送来供献祭的公牛。弥诺斯舍不得献出，因此付出代价。赫拉克勒斯捉住它，忒修斯在马拉松杀死它。||bull
+centaurs|The Centaurs|肯陶洛斯人马族|Κένταυροι|mb|Half human, half horse|半人半马|Wild mountain people who could not handle wine. They were descended from Ixion and a cloud shaped like Hera. Chiron is a different kind.|住在山中的野性族群，一沾酒就闹事。他们是伊克西翁与形似赫拉的云所生的后代。喀戎则出身不同。||bow
+chiron|Chiron|喀戎|Χείρων|mb|The wise Centaur, teacher of heroes|智慧的人马，英雄之师|Son of Cronus. He taught Achilles, Jason, Asclepius and Actaeon. Hurt by accident by Heracles' poisoned arrow, he gave up his immortality to end the pain.|克洛诺斯之子，教导过阿喀琉斯、伊阿宋、阿斯克勒庇俄斯和阿克泰翁。他被赫拉克勒斯的毒箭误伤，为结束痛苦而放弃永生。||staff
+nessus|Nessus|涅索斯|Νέσσος|mb|The Centaur whose blood killed Heracles|以毒血害死赫拉克勒斯的人马|A ferryman who attacked Deianira. Dying, he told her that his blood was a love charm.|渡河时企图侵犯得伊阿尼拉的人马。临死前他骗她说自己的血是爱情灵药。||bow
+python|Python|皮同|Πύθων|mb|The serpent of Delphi|德尔斐巨蟒|It guarded the old oracle of Earth until Apollo shot it. The Pythia, his priestess, is named after it.|看守大地女神的古老神谕所，被阿波罗射杀。他的女祭司“皮提亚”因此得名。||serpent
+ladon|Ladon|拉冬|Λάδων|mb|Dragon of the golden apples|守护金苹果的巨龙|He never slept, coiled around the tree of the Hesperides.|从不入睡，盘绕在赫斯珀里得斯的苹果树上。||serpent
+hesperides|The Hesperides|赫斯珀里得斯|Ἑσπερίδες|ny|Nymphs of the evening|黄昏仙女|They tend a tree of golden apples in the far west, a wedding gift from Earth to Hera.|她们在极西之地照看金苹果树，那是大地送给赫拉的结婚礼物。||apple
+argus|Argus|阿耳戈斯|Ἄργος|mb|The guard with a hundred eyes|百眼守卫|Hera set him to watch Io. Hermes put him to sleep and killed him, and his eyes went into the peacock's tail.|赫拉派他看守伊俄。赫耳墨斯将他催眠后杀死，他的眼睛被放到孔雀尾羽上。||peacock
+talos|Talos|塔罗斯|Τάλως|mb|The bronze man of Crete|克里特的青铜巨人|He ran around the island three times a day and threw rocks at ships. One vein closed by a nail held his life.|他每天绕岛三圈，向船只投石。一枚钉子封住的血管维系着他的生命。||fist
+// nymphs and people the gods met
+syrinx|Syrinx|绪任克斯|Σῦριγξ|ny|The nymph who became reeds|变成芦苇的仙女|She ran from Pan to the river and was turned into reeds, from which he made his pipes.|她为躲避潘逃到河边，化作芦苇，潘用它做成排箫。||pipes
+echo|Echo|厄科|Ἠχώ|ny|Only a voice|只剩声音的仙女|Hera took away her own words, so she could only repeat others. She faded away for love of Narcissus.|赫拉夺走她自己的话语，她只能重复别人的话。她因爱恋那耳喀索斯而憔悴消逝。||mouth
+narcissus|Narcissus|那耳喀索斯|Νάρκισσος|mo|He loved his own reflection|爱上自己倒影的少年|Son of a river and a nymph. He turned everyone away, then fell in love with the face in a pool.|河神与仙女之子。他拒绝所有人，最后爱上水中自己的脸。||flower
+daphne|Daphne|达芙涅|Δάφνη|ny|The girl who became a laurel|化为月桂的少女|A river god's daughter who wanted to stay free. She became a laurel tree to escape Apollo.|想保持自由的河神之女。她为躲避阿波罗而变成月桂树。||tree
+io|Io|伊俄|Ἰώ|mo|The girl turned into a cow|变成母牛的少女|A priestess of Hera whom Zeus wanted. She wandered as a cow all the way to Egypt. Perseus, Heracles, Cadmus and Minos all descend from her.|赫拉的女祭司，被宙斯看上。她以母牛之身一路流浪到埃及。珀耳修斯、赫拉克勒斯、卡德摩斯和弥诺斯都是她的后代。||cow
+epaphus|Epaphus|厄帕福斯|Ἔπαφος|ro|King of Egypt|埃及国王|Son of Zeus and Io, born by the Nile.|宙斯与伊俄之子，生于尼罗河畔。||crown
+libya|Libya|利比亚|Λιβύη|ro|She gave her name to Libya|利比亚之名的由来|Daughter of Epaphus. Her twin sons Agenor and Belus founded the royal houses of Phoenicia and Egypt.|厄帕福斯之女。她的双胞胎儿子阿革诺耳与柏罗斯分别开创腓尼基与埃及的王族。||crown
+belus|Belus|柏罗斯|Βῆλος|ro|King of Egypt|埃及国王|Father of Danaus and Aegyptus.|达那俄斯与埃古普托斯之父。||crown
+danaus|Danaus|达那俄斯|Δαναός|ro|Father of fifty daughters|五十个女儿的父亲|He fled Egypt with his daughters, became king of Argos, and ordered them to kill their husbands on the wedding night.|他带女儿们逃离埃及，成为阿耳戈斯国王，并命令她们在新婚之夜杀死丈夫。||crown
+aegyptus|Aegyptus|埃古普托斯|Αἴγυπτος|ro|Father of fifty sons|五十个儿子的父亲|Twin brother of Danaus. Egypt is named after him. All his sons but Lynceus were killed in one night.|达那俄斯的孪生兄弟，埃及因他得名。除林叩斯外，他的儿子一夜之间全部被杀。||crown
+hypermnestra|Hypermnestra|许珀耳墨斯特拉|Ὑπερμνήστρα|ro|The one who spared her husband|唯一放过丈夫的新娘|The only daughter of Danaus who disobeyed. Perseus and Heracles descend from her.|达那俄斯女儿中唯一抗命的人，珀耳修斯与赫拉克勒斯都是她的后代。||torch
+lynceus|Lynceus|林叩斯|Λυγκεύς|ro|The one who was spared|唯一幸存的新郎|He became king of Argos after Danaus.|他在达那俄斯之后成为阿耳戈斯国王。||crown
+europa|Europa|欧罗巴|Εὐρώπη|ro|The princess on the bull|骑在牛背上的公主|A Phoenician princess carried to Crete by Zeus in the shape of a white bull. The continent of Europe has her name.|腓尼基公主，被化作白牛的宙斯带到克里特。欧洲大陆以她命名。||bull
+callisto|Callisto|卡利斯托|Καλλιστώ|ny|The Great Bear|大熊座|A companion of Artemis, raped by Zeus in disguise and turned into a bear. She became the constellation Ursa Major.|阿尔忒弥斯的同伴，被伪装的宙斯侵犯，后被变成熊，升为大熊座。||bear
+arcas|Arcas|阿耳卡斯|Ἀρκάς|mo|He gave Arcadia its name|阿卡迪亚之名的由来|Son of Callisto. He met his mother as a bear and nearly speared her.|卡利斯托之子。他遇见已变成熊的母亲，险些将她刺死。||bear
+lycaon|Lycaon|吕卡翁|Λυκάων|ro|The wolf king|狼王|King of Arcadia who served human flesh to Zeus as a test. Zeus turned him into a wolf.|阿卡迪亚国王，用人肉招待宙斯以试探他，被变成狼。||wolf
+pandora|Pandora|潘多拉|Πανδώρα|mo|The first woman|第一个女人|Made of clay by Hephaestus, with a gift from every god. She opened the jar that held all troubles, and only hope stayed inside.|由赫菲斯托斯用泥土造成，每位神都给了她一份礼物。她打开装满灾祸的罐子，只有希望留在里面。||jar
+deucalion|Deucalion|丢卡利翁|Δευκαλίων|mo|Survivor of the flood|洪水幸存者|Son of Prometheus. He and Pyrrha made a new people by throwing stones over their shoulders.|普罗米修斯之子。他与皮拉把石头抛过肩头，造出新的人类。||ship
+pyrrha|Pyrrha|皮拉|Πύρρα|mo|Mother of the new people|新人类之母|Daughter of Epimetheus and Pandora, wife of Deucalion.|厄庇米修斯与潘多拉之女，丢卡利翁之妻。||ship
+hellen|Hellen|赫楞|Ἕλλην|mo|Ancestor of the Greeks|希腊人的始祖|The Greeks call themselves Hellenes after him. He is a man, and not Helen of Troy.|希腊人自称“赫楞人”即源于他。他是男性，与特洛伊的海伦无关。||crown
+aeolus_h|Aeolus son of Hellen|埃俄罗斯（赫楞之子）|Αἴολος|ro|Ancestor of many heroes|众多英雄的祖先|King in Thessaly. Sisyphus, Athamas, Salmoneus and Cretheus are his sons. He is often confused with the keeper of the winds.|色萨利国王，西西弗斯、阿塔玛斯、萨尔摩纽斯和克瑞透斯都是他的儿子。常与风的守护者混淆。||crown
+aeolus_w|Aeolus of the winds|埃俄罗斯（风之守护者）|Αἴολος Ἱπποτάδης|mo|Keeper of the winds|风的守护者|He lived on a floating island and gave Odysseus a bag with all the bad winds tied up in it.|住在漂浮的岛上，送给奥德修斯一只扎紧了所有逆风的皮袋。||wind
+semele|Semele|塞墨勒|Σεμέλη|ro|Mortal mother of Dionysus|狄俄尼索斯的凡人母亲|Princess of Thebes. Tricked by Hera, she asked to see Zeus as he really is, and burned. Her son later brought her up from the dead.|忒拜公主。她受赫拉欺骗，要求看到宙斯的真面目，因而被烧死。她的儿子后来把她从冥界带回。||bolt
+danae|Danae|达那厄|Δανάη|ro|Mother of Perseus|珀耳修斯之母|Locked in a bronze room by her father. Zeus came to her as a shower of gold.|被父亲关在青铜密室中，宙斯化作金雨来到她身边。||rain
+leda|Leda|勒达|Λήδα|ro|Queen of Sparta|斯巴达王后|Zeus came to her as a swan. Her children, some from eggs, are Helen, Clytemnestra, Castor and Pollux.|宙斯化作天鹅来到她身边。她的孩子有海伦、克吕泰涅斯特拉、卡斯托耳和波吕丢刻斯，有的生于蛋中。||swan
+antiope_t|Antiope of Thebes|安提俄珀（忒拜）|Ἀντιόπη|ro|Mother of the wall builders|筑城双子之母|Raped by Zeus in the form of a satyr, then kept as a slave by Dirce until her grown sons freed her.|被化作萨堤耳的宙斯侵犯，后被狄耳刻奴役，直到长大的儿子救出她。||wall
+amphion|Amphion and Zethus|安菲翁与仄托斯|Ἀμφίων, Ζῆθος|ro|Builders of the walls of Thebes|忒拜城墙的建造者|Twin sons of Zeus. Zethus carried stones on his back. Amphion played the lyre and the stones followed.|宙斯的双胞胎儿子。仄托斯背运石头，安菲翁弹琴，石头便自己跟来。||lyre
+dirce|Dirce|狄耳刻|Δίρκη|ro|The cruel queen|残忍的王后|Wife of Lycus of Thebes. She tormented Antiope and was tied to a bull by the twins.|忒拜吕科斯之妻，虐待安提俄珀，后被双胞胎绑在公牛上处死。||bull
+niobe|Niobe|尼俄柏|Νιόβη|ro|The mother who boasted|夸耀子女的母亲|Daughter of Tantalus and wife of Amphion. She boasted of having more children than Leto, and lost them all. She became a weeping rock.|坦塔罗斯之女，安菲翁之妻。她夸耀子女比勒托多，结果全部失去，自己化作流泪的岩石。||tear
+arachne|Arachne|阿剌克涅|Ἀράχνη|mo|The weaver who became a spider|变成蜘蛛的织女|A dyer's daughter who wove as well as Athena and would not pretend otherwise.|染匠的女儿，织艺不输雅典娜，也不肯假装谦虚。||web
+actaeon|Actaeon|阿克泰翁|Ἀκταίων|mo|The hunter who became a stag|变成鹿的猎人|Grandson of Cadmus. He saw Artemis bathing and was torn apart by his own dogs.|卡德摩斯的外孙。他撞见阿尔忒弥斯沐浴，被自己的猎犬撕碎。||stag
+hyacinthus|Hyacinthus|雅辛托斯|Ὑάκινθος|mo|The boy who became a flower|化作花朵的少年|A Spartan prince loved by Apollo and killed by his discus.|阿波罗所爱的斯巴达王子，死于他掷出的铁饼。||flower
+adonis|Adonis|阿多尼斯|Ἄδωνις|mo|Loved by two goddesses|两位女神争夺的美少年|Born from a myrrh tree, shared between Aphrodite and Persephone, and killed by a boar.|从没药树中诞生，由阿佛洛狄忒与珀耳塞福涅分享，后被野猪撞死。||flower
+myrrha|Myrrha|密耳拉|Μύρρα|ro|Mother of Adonis|阿多尼斯之母|A princess, also called Smyrna, cursed to love her own father. She was turned into the myrrh tree.|又名斯密耳娜的公主，受诅咒爱上自己的父亲，后化为没药树。||tree
+phaethon|Phaethon|法厄同|Φαέθων|he|The boy who drove the Sun|驾驶太阳车的少年|Son of Helios. He asked for one day with his father's chariot, lost control and burned the earth.|赫利俄斯之子。他要求驾驶父亲的太阳车一天，结果失控，烧焦了大地。||sun
+endymion|Endymion|恩底弥翁|Ἐνδυμίων|mo|The sleeper|长眠者|A beautiful young man who sleeps for ever and never grows old, visited by the Moon.|永远沉睡、永不衰老的美少年，月亮女神夜夜来看他。||moon
+tithonus|Tithonus|提托诺斯|Τιθωνός|ro|He could not die|求死不得的人|A Trojan prince loved by Dawn. She asked for eternal life for him but forgot to ask for youth.|黎明女神所爱的特洛伊王子。她为他求得永生，却忘了求青春。||cicada
+orion|Orion|俄里翁|Ὠρίων|he|The giant hunter|巨人猎手|A huge hunter who could walk on the sea. There are many stories of his death, and all of them end in the stars.|能在海上行走的巨人猎手。他的死法有多种说法，但最后都升为星座。||star
+midas|Midas|弥达斯|Μίδας|ro|The golden touch|点石成金的国王|King of Phrygia. He wished that all he touched would turn to gold, and later earned donkey's ears for judging against Apollo.|弗里吉亚国王。他许愿触物成金，后来又因评判阿波罗落败而长出驴耳。||crown
+marsyas|Marsyas|玛耳绪阿斯|Μαρσύας|mb|The satyr who challenged Apollo|挑战阿波罗的萨堤耳|He found the pipes Athena threw away and lost a contest that cost him his skin.|他捡到雅典娜丢掉的双管笛，与阿波罗比赛落败，被剥了皮。||pipes
+silenus|Silenus|西勒诺斯|Σειληνός|mb|Old teacher of Dionysus|狄俄尼索斯的老导师|A fat, wise and usually drunk companion of the wine god.|酒神身边又胖又智慧、常常喝醉的老伙伴。||grapes
+sisyphus|Sisyphus|西西弗斯|Σίσυφος|ro|The man who cheated Death twice|两次骗过死神的人|Founder of Corinth and the trickiest of men. He rolls a stone uphill for ever.|科林斯的建立者，最狡猾的凡人。他永远在推石上山。||stone
+tantalus|Tantalus|坦塔罗斯|Τάνταλος|ro|Hungry and thirsty for ever|永受饥渴者|A son of Zeus who dined with the gods and abused it. The word tantalise comes from him.|宙斯之子，曾与诸神同桌，却滥用了这份信任。英文“逗引”（tantalise）一词源自他。||grapes
+ixion|Ixion|伊克西翁|Ἰξίων|ro|Bound to a burning wheel|被绑在火轮上的人|King of the Lapiths. The first to murder a relative, he was forgiven by Zeus and then tried to seduce Hera.|拉庇泰人之王。他最先杀害亲人，得到宙斯宽恕，却又企图引诱赫拉。||wheel
+nephele_c|The cloud Nephele|云女涅斐勒|Νεφέλη|ny|A cloud shaped like Hera|形似赫拉的云|Zeus made her to trap Ixion. Later writers treat her as the same Nephele who married Athamas.|宙斯造她来试探伊克西翁。后来有些作家把她与阿塔玛斯之妻涅斐勒视为同一人。||cloud
+pirithous|Pirithous|庇里托俄斯|Πειρίθοος|ro|Best friend of Theseus|忒修斯的挚友|King of the Lapiths. He tried to carry off Persephone herself and is still in Hades.|拉庇泰人之王。他妄想抢走珀耳塞福涅，至今仍困在冥界。||sword
+hippodamia_l|Hippodamia of the Lapiths|希波达弥亚（拉庇泰）|Ἱπποδάμεια|ro|The bride at the Centaur battle|人马之战的新娘|Bride of Pirithous. The drunken Centaurs tried to carry her off at the wedding.|庇里托俄斯的新娘。婚礼上醉酒的人马企图把她抢走。||necklace
+orpheus|Orpheus|俄耳甫斯|Ὀρφεύς|he|The greatest singer|最伟大的歌手|His music moved trees, stones and the king of the dead. He lost Eurydice by looking back.|他的音乐能感动树木、石头和冥王。他因回头一望而永远失去欧律狄刻。||lyre
+eurydice|Eurydice|欧律狄刻|Εὐρυδίκη|ny|Lost twice|两度失去的妻子|She died from a snake bite soon after her wedding, and nearly came back.|新婚不久被蛇咬死，差一点就能重返人间。||snake
+baucis|Baucis and Philemon|包喀斯与菲勒蒙|Βαυκίς, Φιλήμων|mo|The kind old couple|善良的老夫妇|Poor and generous, they alone let two strangers in. The strangers were Zeus and Hermes.|贫穷而慷慨，只有他们收留了两位陌生人，而陌生人正是宙斯与赫耳墨斯。||tree
+pygmalion|Pygmalion|皮格马利翁|Πυγμαλίων|ro|He loved a statue|爱上雕像的人|A sculptor of Cyprus whose ivory statue came to life. The statue has no name in Ovid; Galatea is a much later addition.|塞浦路斯的雕刻家，他的象牙雕像活了过来。奥维德没有给雕像取名，“伽拉忒亚”是很久以后才加上的。||statue
+ceyx|Ceyx|刻宇克斯|Κήυξ|ro|The drowned king|溺水的国王|Son of the Morning Star and husband of Alcyone.|晨星之子，阿尔库俄涅的丈夫。||bird
+alcyone|Alcyone|阿尔库俄涅|Ἀλκυόνη|ro|The halcyon days|“太平日”的由来|She threw herself after her drowned husband and both became kingfishers.|她为溺死的丈夫投海，两人都化为翠鸟。||bird
+tereus|Tereus|忒柔斯|Τηρεύς|ro|King of Thrace|色雷斯国王|He raped his wife's sister and cut out her tongue so that she could not tell.|他强暴了妻子的妹妹，并割下她的舌头，使她无法说出真相。||bird
+procne|Procne|普洛克涅|Πρόκνη|ro|The avenging sister|复仇的姐姐|Athenian princess and wife of Tereus. She became a nightingale, or in Roman poets a swallow.|雅典公主，忒柔斯之妻。她变成夜莺，罗马诗人则说是燕子。||bird
+philomela|Philomela|菲罗墨拉|Φιλομήλα|ro|She wove what she could not say|把说不出的话织进布里|She told her sister the truth in a woven cloth.|她把真相织在布上告诉姐姐。||loom
+pyramus|Pyramus|皮剌摩斯|Πύραμος|mo|The lover at the wall|隔墙的恋人|A young man of Babylon whose story, told by Ovid, is an ancestor of Romeo and Juliet.|巴比伦青年，奥维德讲述的这段故事是《罗密欧与朱丽叶》的先声。||wall
+thisbe|Thisbe|提斯柏|Θίσβη|mo|The girl next door|隔壁的少女|She escaped the lion. Pyramus thought that she had not.|她逃过了狮子，皮剌摩斯却以为她没有。||wall
+hero_l|Hero|赫洛|Ἡρώ|mo|The light in the tower|塔上点灯的女子|A priestess of Aphrodite at Sestos who lit a lamp each night to guide Leander.|塞斯托斯的阿佛洛狄忒女祭司，每晚点灯为勒安德耳引路。||lamp
+leander|Leander|勒安德耳|Λέανδρος|mo|He swam the strait every night|每夜游过海峡的青年|A young man of Abydos who drowned when the lamp went out.|阿彼多斯青年，灯灭之夜溺水而死。||wave
+erysichthon|Erysichthon|厄律西克同|Ἐρυσίχθων|ro|The man who ate himself|吃掉自己的人|He cut down Demeter's sacred tree and was given endless hunger.|他砍倒得墨忒耳的圣树，被罚永远饥饿。||tree

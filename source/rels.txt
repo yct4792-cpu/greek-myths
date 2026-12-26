@@ -1,0 +1,695 @@
+// F father+mother>children   ('-' = no parent named / born from one parent)
+// A father+mother>child|source en|source zh      an alternative version of the parents
+// U a+b|m married, l lovers, f by force or deception, v loved without return|note en|note zh
+// R a>b|kind|en|zh|story   k killed, h helped, t raised or taught, p punished, e fought, b betrayed, r friends
+F -+chaos>gaia tartarus eros erebus nyx
+F -+nyx>hypnos thanatos eris nemesis fates
+F -+gaia>uranus pontus
+F uranus+gaia>oceanus coeus crius hyperion iapetus cronus theia rhea themis mnemosyne phoebe tethys cyclopes hundredhanders furies giants
+F tartarus+gaia>typhon
+F -+pontus>nereus
+F pontus+gaia>phorcys ceto
+F oceanus+tethys>styx metis clymene doris dione
+F coeus+phoebe>leto asteria
+F hyperion+theia>helios selene eos
+F iapetus+clymene>atlas prometheus epimetheus menoetius
+F cronus+rhea>hestia demeter hera hades poseidon zeus
+F astraeus+eos>boreas zephyrus
+F -+crius>astraeus perses
+F perses+asteria>hecate
+F -+styx>nike
+F nereus+doris>thetis amphitrite galatea
+F phorcys+ceto>gorgons medusa graeae echidna ladon
+F poseidon+medusa>pegasus chrysaor
+F -+chrysaor>geryon
+F typhon+echidna>cerberus hydra chimera sphinx nemeanlion
+F -+gaia>python
+F -+atlas>maia electra_p merope taygete calypso hesperides
+F cronus+->chiron
+F zeus+metis>athena
+F zeus+hera>ares hebe eileithyia hephaestus
+F zeus+leto>apollo artemis
+F zeus+demeter>persephone
+F zeus+maia>hermes
+F zeus+semele>dionysus
+F zeus+mnemosyne>muses calliope
+F zeus+->graces
+F -+uranus>aphrodite
+F ares+aphrodite>harmonia phobos
+F poseidon+amphitrite>triton
+F poseidon+gaia>charybdis
+F hermes+->pan autolycus myrtilus
+F hermes+aphrodite>hermaphroditus
+F apollo+->asclepius aristaeus
+F -+asclepius>hygieia
+F dionysus+aphrodite>priapus
+F -+calliope>orpheus
+F -+muses>sirens
+F minos+pasiphae>androgeus ariadne phaedra
+F cretanbull+pasiphae>minotaur
+F ixion+nephele_c>centaurs nessus
+F -+ixion>pirithous
+F zeus+io>epaphus
+F -+epaphus>libya
+F poseidon+libya>agenor belus
+F -+belus>danaus aegyptus
+F -+danaus>hypermnestra
+F -+aegyptus>lynceus
+F agenor+telephassa>europa cadmus
+F zeus+europa>minos rhadamanthus
+F -+lycaon>callisto
+F zeus+callisto>arcas
+F prometheus+->deucalion
+F epimetheus+pandora>pyrrha
+F deucalion+pyrrha>hellen
+F -+hellen>aeolus_h
+F -+aeolus_h>sisyphus salmoneus athamas cretheus
+F -+salmoneus>tyro
+F sisyphus+merope>glaucus_c
+F helios+clymene>phaethon
+F helios+->aeetes circe pasiphae
+F aristaeus+autonoe>actaeon
+F zeus+->tantalus
+F -+tantalus>pelops niobe
+F zeus+antiope_t>amphion
+F eos+tithonus>memnon
+F poseidon+->orion
+F pandion+->procne philomela erechtheus
+F -+aeolus_w>alcyone
+// Argos, Heracles
+F -+acrisius>danae
+F zeus+danae>perseus
+F cepheus+cassiopeia>andromeda
+F perseus+andromeda>electryon alcaeus sthenelus
+F -+electryon>alcmene
+F -+alcaeus>amphitryon
+F -+sthenelus>eurystheus
+F zeus+alcmene>heracles
+F amphitryon+alcmene>iphicles
+F -+iphicles>iolaus
+F heracles+deianira>hyllus
+F heracles+->telephus
+F ares+->hippolyta penthesilea oenomaus antiope_a
+F -+pelias>alcestis
+F poseidon+->bellerophon
+F zeus+->sarpedon
+// Argonauts
+F cretheus+tyro>aeson
+F poseidon+tyro>pelias neleus
+F -+aeson>jason
+F athamas+nephele_a>phrixus helle
+F cadmus+harmonia>ino semele agave autonoe polydorus_t
+F -+aeetes>medea apsyrtus
+F -+creon_c>glauce
+F -+neleus>nestor
+F oeneus+althaea>meleager deianira
+F -+oeneus>tydeus
+F boreas+orithyia>boreads
+// Sparta
+F tyndareus+leda>castor clytemnestra
+F zeus+leda>helen pollux
+F -+icarius>penelope
+// Athens
+F -+gaia>cecrops
+F hephaestus+gaia>erichthonius
+F -+erichthonius>pandion
+F -+erechtheus>orithyia creusa_a procris
+F apollo+creusa_a>ion
+F aegeus+aethra>theseus
+F theseus+antiope_a>hippolytus
+F theseus+phaedra>demophon
+F -+daedalus>icarus
+// Thebes
+F echion+agave>pentheus
+F -+polydorus_t>labdacus
+F -+labdacus>laius
+F laius+jocasta>oedipus
+F oedipus+jocasta>antigone ismene eteocles polynices
+F -+creon_t>haemon megara
+F amphiaraus+eriphyle>alcmaeon
+F -+tydeus>diomedes
+// Atreus
+F -+oenomaus>hippodamia
+F pelops+hippodamia>atreus thyestes
+F pelops+->chrysippus
+F atreus+aerope>agamemnon menelaus
+F -+thyestes>pelopia
+F thyestes+pelopia>aegisthus
+F agamemnon+clytemnestra>iphigenia electra chrysothemis orestes
+F menelaus+helen>hermione
+// Troy
+F zeus+electra_p>dardanus
+F -+dardanus>erichthonius_t
+F -+erichthonius_t>tros
+F -+tros>ilus assaracus ganymede
+F -+ilus>laomedon
+F -+assaracus>capys
+F -+capys>anchises
+F -+laomedon>priam tithonus hesione
+F priam+hecuba>hector paris cassandra helenus deiphobus troilus polyxena polydorus creusa_t
+F hector+andromache>astyanax
+F anchises+aphrodite>aeneas
+F aeneas+creusa_t>ascanius
+// Aeacids and others
+F zeus+aegina>aeacus
+F -+aeacus>peleus telamon
+F peleus+thetis>achilles
+F achilles+deidamia>neoptolemus
+F -+lycomedes>deidamia
+F -+telamon>ajax
+F telamon+hesione>teucer
+F -+nestor>antilochus
+F -+autolycus>anticlea
+F laertes+anticlea>odysseus
+F odysseus+penelope>telemachus
+F odysseus+circe>telegonus
+// ---- other versions
+A zeus+dione>aphrodite|Homer, Iliad 5|荷马《伊利亚特》第五卷
+A -+hera>hephaestus|Hesiod, Theogony: Hera alone|赫西俄德《神谱》：赫拉独自所生
+A zeus+themis>fates|Hesiod, Theogony 901–906|赫西俄德《神谱》901–906行
+A ares+aphrodite>eros|Later poets, first in Simonides|后来的诗人，最早见于西摩尼得斯
+A zeus+nemesis>helen|The Cypria; Apollodorus 3.10.7|《库普里亚》；阿波罗多洛斯3.10.7
+A zeus+hera>eris|Homer calls her the sister of Ares (Iliad 4)|荷马称她为阿瑞斯的姐妹（《伊利亚特》第四卷）
+A sisyphus+anticlea>odysseus|A slander used by his enemies in tragedy|悲剧中敌人对他的诽谤
+A poseidon+aethra>theseus|Bacchylides; Apollodorus gives both|巴克基利得斯；阿波罗多洛斯两说并存
+A apollo+calliope>orpheus|Apollodorus 1.3.2 names both Oeagrus and Apollo|阿波罗多洛斯1.3.2并列俄阿格洛斯与阿波罗
+A zeus+persephone>dionysus|The Orphic Zagreus story|俄耳甫斯教的扎格柔斯故事
+A zeus+styx>persephone|Apollodorus 1.3.1|阿波罗多洛斯1.3.1
+A zeus+leda>castor|Homeric Hymns: both twins are sons of Zeus|《荷马颂诗》：双子皆为宙斯之子
+A theseus+helen>iphigenia|Stesichorus, in Pausanias 2.22|斯忒西科罗斯，见保萨尼阿斯2.22
+A odysseus+calypso>telegonus|Eugammon, in one late report|欧伽蒙，见较晚的记载
+A gaia+tartarus>echidna|Apollodorus 2.1.2|阿波罗多洛斯2.1.2
+A glaucus_c+->bellerophon|Homer, Iliad 6|荷马《伊利亚特》第六卷
+A hermes+penelope>pan|Apollodorus, Epitome 7.38|阿波罗多洛斯《摘要》7.38
+A typhon+echidna>ladon|Apollodorus 2.5.11|阿波罗多洛斯2.5.11
+A -+nyx>hesperides|Hesiod, Theogony 215|赫西俄德《神谱》215行
+A apollo+hecuba>troilus|Apollodorus 3.12.5|阿波罗多洛斯3.12.5
+// ---- marriages and loves
+U uranus+gaia|m|He is also her son|他同时也是她的儿子
+U cronus+rhea|m|Brother and sister|兄妹
+U oceanus+tethys|m
+U zeus+hera|m|Brother and sister; king and queen of the gods|兄妹；众神之王与天后
+U zeus+metis|m|His first wife, whom he swallowed|首任妻子，后被他吞下
+U zeus+themis|m|His second wife|第二位妻子
+U zeus+leto|l
+U zeus+mnemosyne|l|Nine nights, nine Muses|九夜，九位缪斯
+U zeus+demeter|l
+U zeus+maia|l
+U zeus+semele|l
+U zeus+io|f
+U zeus+europa|f|He carried her off as a bull|化作公牛将她掳走
+U zeus+callisto|f|In the disguise of Artemis|伪装成阿尔忒弥斯
+U zeus+danae|f|As a shower of gold|化作金雨
+U zeus+leda|f|As a swan|化作天鹅
+U zeus+alcmene|f|Disguised as her husband|伪装成她的丈夫
+U zeus+antiope_t|f|As a satyr|化作萨堤耳
+U zeus+aegina|f|Carried off by an eagle or as a flame|化作鹰或火焰掳走
+U zeus+asteria|v|She became an island to escape him|她化作岛屿逃离
+U zeus+thetis|v|He gave her up because of a prophecy|因预言而放弃
+U zeus+ganymede|f|Carried off to Olympus|带上奥林匹斯
+U poseidon+amphitrite|m
+U poseidon+medusa|f|A willing meeting in Hesiod, a rape in Ovid|赫西俄德写作两情相悦，奥维德写作强暴
+U poseidon+demeter|f|He caught her in the shape of a horse|化作公马追上她
+U poseidon+tyro|f|Disguised as a river god|伪装成河神
+U poseidon+aethra|l
+U poseidon+pelops|l|He gave him the winged horses|送给他飞驰的神马
+U hades+persephone|m|He carried her off, then made her queen|先将她掳走，后立为冥后
+U hephaestus+aphrodite|m|In the Odyssey|见《奥德赛》
+U hephaestus+graces|m|Aglaea in Hesiod, Charis in the Iliad|赫西俄德称阿格莱亚，《伊利亚特》称卡里斯
+U hephaestus+athena|v|She fought him off|她将他击退
+U ares+aphrodite|l
+U aphrodite+adonis|l
+U persephone+adonis|l
+U aphrodite+anchises|l
+U aphrodite+hermes|l
+U aphrodite+dionysus|l
+U apollo+daphne|v|She became a laurel tree|她化为月桂树
+U apollo+hyacinthus|l
+U apollo+cassandra|v|He cursed her for refusing|因被拒而诅咒她
+U apollo+creusa_a|f
+U dionysus+ariadne|m
+U eros+psyche|m
+U heracles+hebe|m|After he became a god|成神之后
+U heracles+megara|m
+U heracles+omphale|l
+U heracles+deianira|m
+U heracles+iole|f|Taken when he sacked her city|攻破她的城后将她带走
+U hyllus+iole|m
+U eos+tithonus|m
+U eos+cephalus|f|She carried him off|将他掳走
+U eos+orion|l
+U selene+endymion|l
+U pan+syrinx|v|She became reeds|她化为芦苇
+U pan+echo|v
+U echo+narcissus|v
+U polyphemus+galatea|v
+U boreas+orithyia|f
+U iapetus+clymene|m
+U epimetheus+pandora|m
+U deucalion+pyrrha|m
+U sisyphus+merope|m
+U ixion+hera|v|He embraced a cloud instead|他抱住的只是一朵云
+U orpheus+eurydice|m
+U pirithous+hippodamia_l|m
+U pirithous+persephone|v
+U ceyx+alcyone|m
+U tereus+procne|m
+U tereus+philomela|f
+U pyramus+thisbe|l
+U hero_l+leander|l
+U amphion+niobe|m|Niobe married Amphion|尼俄柏嫁给安菲翁
+U hypermnestra+lynceus|m
+U perseus+andromeda|m
+U cepheus+cassiopeia|m
+U polydectes+danae|v
+U amphitryon+alcmene|m
+U admetus+alcestis|m
+U proetus+stheneboea|m
+U stheneboea+bellerophon|v
+U jason+medea|m
+U jason+hypsipyle|l
+U jason+glauce|m
+U cretheus+tyro|m
+U athamas+nephele_a|m
+U athamas+ino|m
+U aegeus+medea|m
+U aegeus+aethra|l
+U oeneus+althaea|m
+U meleager+atalanta|v
+U atalanta+hippomenes|m
+U castor+leucippides|f
+U pollux+leucippides|f
+U agenor+telephassa|m
+U minos+pasiphae|m
+U pasiphae+cretanbull|v|A curse sent by Poseidon|波塞冬降下的诅咒
+U theseus+ariadne|l
+U theseus+phaedra|m
+U theseus+antiope_a|f|Carried off by him, or won by Heracles for him|被他掳走，一说由赫拉克勒斯赠予
+U theseus+helen|f|He kidnapped her when she was a child|在她年幼时将她劫走
+U phaedra+hippolytus|v
+U cephalus+procris|m
+U cadmus+harmonia|m
+U echion+agave|m
+U aristaeus+autonoe|m
+U aristaeus+eurydice|v|Only in Virgil|仅见于维吉尔
+U laius+jocasta|m
+U laius+chrysippus|f
+U oedipus+jocasta|m|Neither knew that she was his mother|两人都不知她是他的母亲
+U haemon+antigone|l|They were to be married|两人已有婚约
+U amphiaraus+eriphyle|m
+U pelops+hippodamia|m
+U atreus+aerope|m
+U thyestes+aerope|l
+U thyestes+pelopia|f|He was her father|他是她的父亲
+U atreus+pelopia|m
+U agamemnon+clytemnestra|m
+U aegisthus+clytemnestra|l
+U agamemnon+cassandra|f|His captive after Troy|特洛伊陷落后的女俘
+U agamemnon+chryseis|f|His captive|他的女俘
+U agamemnon+briseis|f|He took her from Achilles|从阿喀琉斯处夺来
+U menelaus+helen|m
+U paris+helen|m
+U paris+oenone|m
+U deiphobus+helen|m
+U orestes+hermione|m
+U neoptolemus+hermione|m
+U pylades+electra|m
+U tyndareus+leda|m
+U priam+hecuba|m
+U hector+andromache|m
+U neoptolemus+andromache|f|His captive after Troy|特洛伊陷落后的女俘
+U helenus+andromache|m
+U aeneas+creusa_t|m
+U aeneas+dido|l
+U ajax_l+cassandra|f|He dragged her from Athena's statue|将她从雅典娜神像旁拖走
+U telamon+hesione|f|Given to him as a prize|作为战利品赐给他
+U peleus+thetis|m
+U achilles+deidamia|l
+U achilles+patroclus|l|Companions in Homer, lovers in Aeschylus and Plato|荷马写作伙伴，埃斯库罗斯与柏拉图视为恋人
+U achilles+briseis|f|His captive|他的女俘
+U achilles+penthesilea|v|He loved her as she died|她垂死时他爱上了她
+U achilles+polyxena|v
+U odysseus+penelope|m
+U odysseus+circe|l|One year|一年
+U odysseus+calypso|f|She kept him seven years|被她挽留七年
+U odysseus+nausicaa|v
+U telemachus+circe|m|In the lost Telegony|见失传的《忒勒戈诺斯纪》
+U telegonus+penelope|m|In the lost Telegony|见失传的《忒勒戈诺斯纪》
+U laertes+anticlea|m
+U perses+asteria|m
+U nereus+doris|m
+U phorcys+ceto|m
+U typhon+echidna|m
+// ---- other bonds
+R cronus>uranus|p|Cut him with a sickle and took his throne|用镰刀伤他并夺取王位|uranus
+R gaia>cronus|h|Made the sickle for him|为他打造镰刀|uranus
+R zeus>cronus|e|Overthrew him after ten years of war|十年战争后将他推翻|titanomachy
+R metis>zeus|h|Mixed the drug that freed the swallowed gods|配药救出被吞的诸神|cronus
+R rhea>zeus|h|Hid him in a cave on Crete|把他藏在克里特山洞|cronus
+R zeus>atlas|p|Made him hold up the sky|罚他扛起天空|titanomachy
+R zeus>menoetius|p|Struck him with lightning|用雷霆将他击落|titanomachy
+R hundredhanders>zeus|h|Buried the Titans under rocks|用巨石埋住泰坦|titanomachy
+R cyclopes>zeus|h|Made the thunderbolt|打造雷霆|titanomachy
+R cyclopes>poseidon|h|Made the trident|打造三叉戟|titanomachy
+R cyclopes>hades|h|Made the helmet of invisibility|打造隐身头盔|titanomachy
+R styx>zeus|h|First to join his side|最先投奔他|titanomachy
+R zeus>typhon|e|Threw Mount Etna on him|用埃特纳山将他压住|typhon
+R giants>zeus|e|Attacked Olympus|攻打奥林匹斯|giants
+R heracles>giants|k|Shot them as the gods fought|与诸神并肩射杀他们|giants
+R zeus>prometheus|p|Chained him to a mountain|把他锁在山上|prometheus
+R heracles>prometheus|h|Shot the eagle and freed him|射下老鹰将他释放|labours2
+R prometheus>deucalion|h|Warned him of the flood|预先警告他洪水将至|flood
+R hephaestus>athena|h|Split Zeus' head so that she could be born|劈开宙斯的头助她诞生|athena
+R hephaestus>pandora|h|Shaped her out of clay|用泥土塑造她|pandora
+R hera>hephaestus|p|Threw him out of heaven|把他扔下天庭|hephaestus
+R dionysus>hephaestus|h|Got him drunk and led him home|灌醉他并带他回家|hephaestus
+R thetis>hephaestus|h|Took him in when he fell into the sea|他坠海时收留了他|hephaestus
+R helios>hephaestus|h|Told him about Aphrodite and Ares|向他揭露阿佛洛狄忒与阿瑞斯|net
+R hephaestus>ares|p|Caught him in a net|用网将他捉住|net
+R hera>leto|p|Forbade every land to let her give birth|禁止一切土地容她分娩|leto
+R apollo>python|k|Shot the serpent of Delphi|射杀德尔斐巨蟒|leto
+R hermes>apollo|e|Stole his cattle, then gave him the lyre|偷走他的牛，后以里拉琴相赠|hermes
+R hermes>argus|k|Sent him to sleep and killed him|使他入睡后将其杀死|io
+R hera>io|p|Drove her across the world with a fly|用牛虻把她赶遍世界|io
+R prometheus>io|h|Told her how her journey would end|告诉她旅程的结局|io
+R hecate>demeter|h|Searched with her by torchlight|举着火炬陪她寻找|persephone
+R helios>demeter|h|Told her who had taken Persephone|告诉她是谁带走珀耳塞福涅|persephone
+R hermes>persephone|h|Brought her back up to the light|把她带回人间|persephone
+R athena>poseidon|e|Beat him in the contest for Athens|在争夺雅典时胜出|athens
+R cecrops>athena|h|Judged the contest in her favour|裁定她获胜|athens
+R hera>semele|b|Talked her into the fatal wish|哄她许下致命的愿望|dionysus
+R ino>dionysus|t|Nursed him as a baby|哺育幼年的他|dionysus
+R silenus>dionysus|t|His old teacher and companion|他年老的导师与伙伴|midas
+R dionysus>midas|h|Granted his golden wish|赐他点金之愿|midas
+R apollo>midas|p|Gave him donkey's ears|让他长出驴耳|midas
+R dionysus>pentheus|p|Led him to his death|引他走向死亡|pentheus
+R agave>pentheus|k|Tore him apart in a trance|在迷狂中将他撕碎|pentheus
+R autonoe>pentheus|k|Helped to kill him|参与杀害|pentheus
+R tiresias>pentheus|h|Warned him to accept the god|劝他接纳酒神|pentheus
+R aphrodite>psyche|e|Set her four impossible tasks|给她四项不可能的任务|psyche
+R ares>adonis|k|In some versions he was the boar|有些版本说野猪就是他|adonis
+R chiron>asclepius|t|Taught him medicine|教他医术|asclepius
+R zeus>asclepius|k|Struck him for raising the dead|因他起死回生而将其击杀|asclepius
+R artemis>orion|k|One of several versions of his death|他的死法有多种，此为其一|orion
+R epimetheus>prometheus|b|Forgot his warning|忘记了他的警告|pandora
+R zeus>lycaon|p|Turned him into a wolf|把他变成狼|flood
+R artemis>callisto|p|Drove her out when she was pregnant|发现她怀孕便将其逐出|callisto
+R hera>callisto|p|Turned her into a bear|把她变成熊|callisto
+R nemesis>narcissus|p|Made him love his own face|让他爱上自己的脸|narcissus
+R hera>echo|p|Took away her own words|夺走她自己的话语|narcissus
+R zephyrus>hyacinthus|k|Blew the discus off course, in one version|一说是他把铁饼吹偏|hyacinthus
+R athena>arachne|p|Turned her into a spider|把她变成蜘蛛|arachne
+R apollo>niobe|p|Killed her sons|杀死她的儿子们|niobe
+R artemis>niobe|p|Killed her daughters|杀死她的女儿们|niobe
+R niobe>leto|e|Boasted of having more children|夸耀自己子女更多|niobe
+R artemis>actaeon|p|Turned him into a stag|把他变成鹿|actaeon
+R chiron>actaeon|t|Taught him to hunt|教他狩猎|actaeon
+R zeus>phaethon|k|Struck him out of the sky|将他从空中击落|phaethon
+R zephyrus>psyche|h|Carried her down to the palace|把她轻轻带到宫殿|psyche
+R athena>marsyas|e|Threw away the pipes that he found|她丢掉的笛子被他拾得|midas
+R apollo>marsyas|k|Skinned him after the contest|比赛后剥了他的皮|midas
+R sisyphus>thanatos|e|Chained him up|把他锁了起来|sisyphus
+R sisyphus>zeus|b|Told Asopus where Aegina was|泄露埃癸娜的去向|sisyphus
+R autolycus>sisyphus|e|Stole his cattle and was found out|偷他的牛被识破|sisyphus
+R zeus>sisyphus|p|Gave him a stone to push for ever|罚他永远推石|sisyphus
+R zeus>tantalus|p|Hung food and water out of his reach|让食物与水永远够不着|tantalus
+R tantalus>pelops|k|Served him to the gods; they brought him back|把他做成菜宴请诸神，后被复活|tantalus
+R zeus>ixion|p|Tied him to a wheel of fire|把他绑在火轮上|ixion
+R hades>orpheus|h|Let Eurydice go, on one condition|有条件地放走欧律狄刻|orpheus
+R orpheus>sirens|e|Drowned out their song|用琴声盖过她们|argo
+R aphrodite>pygmalion|h|Brought his statue to life|赋予他的雕像生命|pygmalion
+R baucis>zeus|h|Took him in when nobody else would|无人收留时接待了他|baucis
+R baucis>hermes|h|Took him in when nobody else would|无人收留时接待了他|baucis
+R procne>philomela|h|Read the cloth and set her free|读懂织布，将她救出|philomela
+R demeter>erysichthon|p|Cursed him with endless hunger|罚他永远饥饿|erysichthon
+R danaus>aegyptus|e|Fled from him with fifty daughters|带五十个女儿逃离他|danaids
+R athena>perseus|h|Gave him the polished shield|给他光亮如镜的盾|medusa
+R hermes>perseus|h|Gave him the curved sword|给他弯刀|medusa
+R perseus>graeae|e|Stole their eye|偷走她们的眼睛|medusa
+R perseus>medusa|k|Beheaded her|斩下她的头|medusa
+R gorgons>perseus|e|Chased him for their sister|为妹妹追赶他|medusa
+R perseus>polydectes|k|Turned him to stone|把他化为石头|andromeda
+R perseus>acrisius|k|Killed by accident with a discus|用铁饼误杀|andromeda
+R acrisius>danae|b|Locked her up, then set her adrift|先囚禁她，后投入大海|medusa
+R acrisius>proetus|e|Fought him even in the womb|在母腹中就开始争斗|bellerophon
+R perseus>atlas|p|Turned him to stone, in Ovid|奥维德说他将其化为石山|andromeda
+R athena>bellerophon|h|Gave him the golden bridle|给他金辔头|bellerophon
+R bellerophon>pegasus|r|Tamed and rode him|驯服并驾驭|bellerophon
+R bellerophon>chimera|k|Shot it from the air|从空中射杀|bellerophon
+R stheneboea>bellerophon|b|Accused him falsely|诬告他|bellerophon
+R proetus>bellerophon|b|Sent him off with a letter asking for his death|让他带着索命信上路|bellerophon
+R iobates>bellerophon|e|Set him deadly tasks|给他布下致命任务|bellerophon
+R hera>heracles|e|Hated him from birth|从他出生起便恨他|heracles
+R heracles>megara|p|Killed their children in madness|发狂时杀死两人的孩子|heracles
+R chiron>heracles|r|Wounded by his arrow by accident|被他的箭误伤|labours1
+R eurystheus>heracles|e|Set the twelve labours|下达十二项任务|labours1
+R iolaus>heracles|h|Burned the Hydra's necks|灼烧许德拉的断颈|labours1
+R heracles>nemeanlion|k|First labour|第一项任务|labours1
+R heracles>hydra|k|Second labour|第二项任务|labours1
+R heracles>cretanbull|e|Seventh labour|第七项任务|labours2
+R heracles>hippolyta|k|Ninth labour|第九项任务|labours2
+R heracles>geryon|k|Tenth labour|第十项任务|labours2
+R heracles>antaeus|k|Crushed him in the air|将他举离地面勒死|labours2
+R heracles>ladon|k|Eleventh labour, in one version|第十一项任务，此为一说|labours2
+R atlas>heracles|h|Fetched the golden apples for him|替他取来金苹果|labours2
+R heracles>cerberus|e|Twelfth labour|第十二项任务|labours2
+R heracles>theseus|h|Pulled him out of Hades|把他从冥界救出|underworldheist
+R heracles>laomedon|k|Sacked Troy for a broken promise|因其背约而攻破特洛伊|troyfounding
+R heracles>hesione|h|Saved her from the sea monster|从海怪口中救下她|troyfounding
+R heracles>thanatos|e|Wrestled him for Alcestis|为阿尔刻斯提斯与他搏斗|alcestis
+R heracles>alcestis|h|Brought her back from death|把她从死亡中带回|alcestis
+R apollo>admetus|h|Served him, then saved him|曾为他服役，后来救了他|alcestis
+R heracles>admetus|r|His guest and friend|他的宾客与朋友|alcestis
+R heracles>nessus|k|Shot him with a poisoned arrow|用毒箭射死他|deianira
+R nessus>deianira|b|Lied about the power of his blood|谎称他的血有魔力|deianira
+R deianira>heracles|k|Sent him the poisoned robe by mistake|误送毒袍致其死亡|deianira
+R hyllus>heracles|h|Built his pyre|为他筑起火葬堆|deianira
+R philoctetes>heracles|h|Lit his pyre and was given his bow|点燃火葬堆，得到他的弓|deianira
+R hylas>heracles|r|His young companion|他的年轻伙伴|argo
+R pelias>jason|e|Sent him after the fleece|派他去取金羊毛|argo
+R pelias>aeson|b|Took his throne|夺走他的王位|argo
+R chiron>jason|t|Raised him in his cave|在洞穴中把他养大|argo
+R hera>jason|h|Protected his ship|保护他的船|argo
+R athena>jason|h|Helped to build the Argo|帮助建造阿耳戈号|argo
+R jason>phineus|h|His crew drove off the Harpies|他的船员赶走哈耳庇厄|argo
+R boreads>harpies|e|Chased them away for good|将她们永远赶走|argo
+R phineus>jason|h|Told him the way through the rocks|告诉他如何通过撞岩|argo
+R pollux>jason|r|Argonaut|阿耳戈英雄|argo
+R castor>jason|r|Argonaut|阿耳戈英雄|argo
+R orpheus>jason|r|Argonaut|阿耳戈英雄|argo
+R heracles>jason|r|Argonaut, for part of the way|阿耳戈英雄，同行一段|argo
+R aeetes>jason|e|Set him to plough with fire-breathing bulls|命他驾喷火公牛耕田|fleece
+R medea>jason|h|Made him fireproof and put the dragon to sleep|使他不怕火，并让巨龙入睡|fleece
+R medea>aeetes|b|Fled with the fleece|带着金羊毛出逃|fleece
+R medea>apsyrtus|k|Alone, or with Jason|独自或与伊阿宋合谋|fleece
+R circe>medea|h|Cleansed her of the murder|为她洗净杀人之罪|fleece
+R medea>talos|k|Pulled out the nail in his ankle|拔出他脚踝上的钉子|fleece
+R medea>pelias|k|Tricked his daughters into killing him|诱使他的女儿们将他杀死|medea
+R medea>glauce|k|Sent her a poisoned robe|送给她毒袍|medea
+R medea>creon_c|k|Burned holding his daughter|抱着女儿一同被烧死|medea
+R jason>medea|b|Left her for a princess|为公主而抛弃她|medea
+R helios>medea|h|Sent the dragon chariot|派来龙车|medea
+R medea>theseus|e|Tried to poison him|企图毒死他|theseusroad
+R ino>phrixus|e|Plotted to have him sacrificed|密谋将他献祭|goldenram
+R nephele_a>phrixus|h|Sent the golden ram|送来金羊|goldenram
+R aeetes>phrixus|h|Took him in|收留了他|goldenram
+R hera>athamas|p|Drove him mad|将他逼疯|goldenram
+R zeus>salmoneus|k|Struck him for playing god|因他假扮神明而将其击杀|sisyphus
+R artemis>oeneus|p|Sent the boar|派来野猪|calydon
+R meleager>atalanta|h|Gave her the boar's skin|把野猪皮送给她|calydon
+R althaea>meleager|k|Burned the log that held his life|烧掉维系他生命的木柴|calydon
+R aphrodite>hippomenes|h|Gave him three golden apples|给他三个金苹果|atalanta
+R poseidon>minos|p|Cursed him for keeping the bull|因他私留公牛而降下诅咒|minotaur
+R daedalus>pasiphae|h|Built the wooden cow|为她造木牛|minotaur
+R daedalus>minos|h|Built the Labyrinth|建造迷宫|minotaur
+R daedalus>perdix|k|Pushed him off the Acropolis|把他推下卫城|icarus
+R minos>daedalus|p|Locked him up|将他囚禁|icarus
+R minos>aegeus|e|Demanded young Athenians every nine years|每九年索要雅典少年|minotaur
+R ariadne>theseus|h|Gave him the thread|给他线团|theseuscrete
+R theseus>minotaur|k|In the middle of the Labyrinth|在迷宫中央|theseuscrete
+R theseus>ariadne|b|Left her asleep on Naxos|趁她熟睡将她弃于纳克索斯|theseuscrete
+R theseus>cretanbull|k|Killed it at Marathon|在马拉松将其杀死|theseusroad
+R phaedra>hippolytus|b|Accused him in a letter|留信诬告他|hippolytus
+R aphrodite>hippolytus|p|Punished him for ignoring her|因他轻视自己而惩罚他|hippolytus
+R theseus>hippolytus|k|Cursed him with a wish from Poseidon|用波塞冬赐的愿望诅咒他|hippolytus
+R artemis>hippolytus|r|The goddess he served|他侍奉的女神|hippolytus
+R theseus>pirithous|r|Went even to Hades together|连冥界也一同前往|underworldheist
+R hades>pirithous|p|Trapped him on a stone chair|把他困在石椅上|underworldheist
+R centaurs>pirithous|e|Attacked the bride at his wedding|在婚礼上袭击新娘|underworldheist
+R castor>theseus|e|Took Helen back from him|从他手中夺回海伦|underworldheist
+R lycomedes>theseus|k|Pushed him off a cliff|把他推下悬崖|underworldheist
+R athena>erichthonius|t|Raised him on the Acropolis|在卫城将他养大|athens
+R apollo>orestes|h|Ordered the revenge and defended him|命他复仇并为他辩护|orestes
+R athena>orestes|h|Gave the vote that freed him|投下使他获释的一票|orestes
+R furies>orestes|e|Hunted him for killing his mother|因他弑母而追捕他|orestes
+R athena>cadmus|h|Told him to sow the dragon's teeth|让他播种龙牙|cadmus
+R cadmus>echion|r|One of the men who helped build Thebes|协助建造忒拜的人之一|cadmus
+R amphion>dirce|k|Tied her to a bull|将她绑在公牛上|antiope
+R dirce>antiope_t|e|Kept her as a slave|奴役她|antiope
+R laius>oedipus|b|Left him on a mountain as a baby|把婴儿弃于山中|oedipus
+R oedipus>laius|k|At a crossroads, without knowing him|在岔路口，不知其身份|oedipus
+R oedipus>sphinx|e|Answered the riddle|答出谜语|oedipus
+R tiresias>oedipus|h|Told him what he did not want to hear|告诉他不愿听到的真相|oedipus
+R theseus>oedipus|h|Gave him shelter at Colonus|在科罗诺斯收留他|oedipus
+R oedipus>eteocles|p|Cursed both his sons|诅咒两个儿子|seven
+R oedipus>polynices|p|Cursed both his sons|诅咒两个儿子|seven
+R eteocles>polynices|k|They killed each other|兄弟互相杀死|seven
+R polynices>eteocles|k|They killed each other|兄弟互相杀死|seven
+R adrastus>polynices|h|Gave him a daughter and an army|把女儿和军队交给他|seven
+R polynices>eriphyle|b|Bribed her with the necklace|用项链收买她|seven
+R eriphyle>amphiaraus|b|Sent him to his death for jewels|为珠宝送他赴死|seven
+R zeus>capaneus|k|Struck him off the ladder|将他从云梯上击落|seven
+R athena>tydeus|h|Meant to make him immortal, then turned away|本想赐他永生，后转身离去|seven
+R creon_t>antigone|p|Walled her up alive|将她活埋于石墓|antigone
+R antigone>polynices|h|Gave him burial|为他安葬|antigone
+R tiresias>creon_t|h|Warned him too late|警告他时已太迟|antigone
+R alcmaeon>eriphyle|k|To avenge his father|为父报仇|epigoni
+R furies>alcmaeon|e|Hunted him|追捕他|epigoni
+R myrtilus>oenomaus|b|Put wax in his wheels|在他的车轮上装蜡销|pelops
+R pelops>myrtilus|k|Pushed him off a cliff into the sea|把他推入海中|pelops
+R poseidon>pelops|h|Gave him the horses|赠他神马|pelops
+R atreus>thyestes|e|Served him his own children|把他的孩子做成菜给他吃|atreus
+R aegisthus>atreus|k|Killed him for his father|为父杀死他|atreus
+R agamemnon>iphigenia|k|Sacrificed her for a wind|为求风而献祭她|aulis
+R artemis>iphigenia|h|Took her away and left a deer|将她带走，留下一只鹿|aulis
+R clytemnestra>agamemnon|k|In the bath, on the day he came home|归家当天在浴室中|agamemnon
+R aegisthus>agamemnon|k|Planned it with her|与她合谋|agamemnon
+R clytemnestra>cassandra|k|Killed beside Agamemnon|与阿伽门农一同被杀|agamemnon
+R electra>orestes|h|Saved him as a child and planned with him|幼时救他，后与他共谋|orestes
+R orestes>clytemnestra|k|His own mother|他的亲生母亲|orestes
+R orestes>aegisthus|k|To avenge his father|为父报仇|orestes
+R pylades>orestes|r|Never left his side|始终不离左右|orestes
+R iphigenia>orestes|h|Escaped with him from the Taurians|与他一同逃离陶里斯|orestes
+R orestes>neoptolemus|k|At Delphi, over Hermione|在德尔斐，因赫耳弥俄涅|orestes
+R poseidon>laomedon|p|Sent a sea monster|派来海怪|troyfounding
+R zeus>tros|h|Gave him immortal horses for his son|以神马补偿他的儿子|troyfounding
+R chiron>peleus|h|Told him how to hold Thetis|教他如何抓住忒提斯|peleus
+R chiron>achilles|t|Raised and taught him|抚养并教导他|peleus
+R themis>zeus|h|Warned him about the son of Thetis|警告他忒提斯之子的预言|peleus
+R paris>aphrodite|h|Gave her the golden apple|把金苹果判给她|paris
+R aphrodite>paris|h|Promised him Helen and saved his life|许给他海伦，并救过他的命|paris
+R hera>paris|e|Never forgave the judgement|始终不原谅他的评判|paris
+R athena>paris|e|Never forgave the judgement|始终不原谅他的评判|paris
+R paris>menelaus|b|Took his wife while his guest|身为宾客却带走他的妻子|helen
+R odysseus>tyndareus|h|Suggested the suitors' oath|提议求婚者立誓|helen
+R palamedes>odysseus|e|Exposed his fake madness|揭穿他装疯|helen
+R odysseus>palamedes|k|Framed him as a traitor|诬陷他通敌|helen
+R odysseus>achilles|h|Found him among the girls on Scyros|在斯库罗斯宫女中找出他|aulis
+R achilles>telephus|h|Wounded him, then healed him|先伤他，后治好他|aulis
+R calchas>agamemnon|h|Told him what the gods wanted|告诉他神的要求|aulis
+R hector>protesilaus|k|First Greek to die|首位阵亡的希腊人|aulis
+R achilles>agamemnon|e|Quarrelled over Briseis|为布里塞伊斯争吵|wrath
+R thetis>achilles|h|Begged Zeus for his honour|为他的荣誉恳求宙斯|wrath
+R menelaus>paris|e|Won their duel|在决斗中获胜|wrath
+R pandarus>menelaus|e|Shot him and broke the truce|射伤他，破坏停战|wrath
+R diomedes>pandarus|k|With Athena guiding the spear|由雅典娜引导长矛|wrath
+R diomedes>aphrodite|e|Wounded her hand|刺伤她的手|wrath
+R diomedes>ares|e|Wounded him with Athena's help|在雅典娜帮助下刺伤他|wrath
+R diomedes>glaucus_l|r|Family friends on opposite sides|分属敌我的世交|wrath
+R diomedes>rhesus|k|In his sleep, on a night raid|夜袭时在睡梦中|wrath
+R ajax>hector|e|Fought to a draw and swapped gifts|打成平手并互赠礼物|wrath
+R nestor>patroclus|h|Suggested he wear Achilles' armour|建议他穿上阿喀琉斯的铠甲|hector
+R patroclus>sarpedon|k|While Zeus watched|宙斯眼睁睁看着|hector
+R hector>patroclus|k|Thinking at first that he was Achilles|起初以为他是阿喀琉斯|hector
+R apollo>patroclus|e|Struck the armour from him|击落他的铠甲|hector
+R achilles>hector|k|Before the walls of Troy|在特洛伊城墙前|hector
+R athena>hector|b|Tricked him into standing his ground|诱骗他停下迎战|hector
+R hephaestus>achilles|h|Made his new armour|为他打造新铠甲|hector
+R priam>achilles|h|Came to ask for his son's body|前来求取儿子的遗体|hector
+R achilles>troilus|k|At the fountain|在泉边|hector
+R achilles>penthesilea|k|In single combat|单独决斗中|achillesdeath
+R achilles>memnon|k|To avenge Antilochus|为安提罗科斯报仇|achillesdeath
+R memnon>antilochus|k|As he shielded his father|他正保护父亲|achillesdeath
+R paris>achilles|k|With an arrow guided by Apollo|由阿波罗引导的箭|achillesdeath
+R apollo>achilles|k|Guided the arrow|引导那支箭|achillesdeath
+R ajax>achilles|h|Carried his body from the field|从战场上背回他的遗体|achillesdeath
+R odysseus>ajax|e|Won the armour of Achilles|赢得阿喀琉斯的铠甲|ajax
+R athena>ajax|p|Drove him mad|使他发狂|ajax
+R philoctetes>paris|k|With the arrows of Heracles|用赫拉克勒斯的箭|ajax
+R odysseus>philoctetes|b|Left him on Lemnos, then came back for him|把他丢在利姆诺斯，后来又去接回|ajax
+R oenone>paris|b|Would not heal him|拒绝医治他|ajax
+R helenus>odysseus|h|Revealed how Troy could fall|透露特洛伊如何陷落|ajax
+R epeius>odysseus|h|Built the horse|建造木马|horse
+R athena>epeius|h|Guided his hands|指引他的双手|horse
+R sinon>priam|b|Lied about the horse|就木马撒谎|horse
+R neoptolemus>priam|k|At the altar of Zeus|在宙斯祭坛旁|horse
+R menelaus>deiphobus|k|On the last night of Troy|特洛伊最后一夜|horse
+R laocoon>sinon|e|Did not believe him|不相信他|horse
+R neoptolemus>polyxena|k|Sacrificed her at his father's grave|在父亲墓前将她献祭|trojanwomen
+R odysseus>astyanax|k|In one version; Neoptolemus in another|一说是他，一说是涅俄普托勒摩斯|trojanwomen
+R athena>ajax_l|p|Wrecked his ship|毁掉他的船|trojanwomen
+R poseidon>ajax_l|k|Split the rock he boasted on|劈开他夸口时所站的礁石|trojanwomen
+R demophon>aethra|h|Brought their grandmother home|把祖母带回家|trojanwomen
+R proteus>menelaus|h|Told him the way home from Egypt|告诉他从埃及回家的路|trojanwomen
+R odysseus>polyphemus|e|Blinded him|刺瞎他的眼睛|cyclops
+R poseidon>odysseus|e|Kept him from home|阻挠他回家|cyclops
+R aeolus_w>odysseus|h|Gave him the bag of winds|送他风袋|cyclops
+R hermes>odysseus|h|Gave him the herb moly|给他摩吕草|circe
+R circe>odysseus|h|Told him how to pass the Sirens and Scylla|教他如何通过塞壬与斯库拉|circe
+R tiresias>odysseus|h|Told him his future|预言他的未来|circe
+R elpenor>odysseus|r|Asked him for a grave|请求他安葬自己|circe
+R odysseus>sirens|e|Heard them and lived|听过歌声仍活着|sirens
+R scylla>odysseus|e|Took six of his men|抓走他六名船员|sirens
+R eurylochus>odysseus|b|Talked the crew into eating the cattle|怂恿船员吃牛|sirens
+R helios>odysseus|p|Demanded revenge for his cattle|要求为他的牛复仇|sirens
+R ino>odysseus|h|Lent him her veil in the sea|在海中借他头巾|ithaca
+R nausicaa>odysseus|h|Gave him clothes and advice|给他衣服和建议|ithaca
+R alcinous>odysseus|h|Sent him home by ship|派船送他回家|ithaca
+R athena>odysseus|h|His protector through the whole poem|整部史诗中的守护者|ithaca
+R athena>telemachus|h|Travelled with him in disguise|伪装成人陪他旅行|ithaca
+R eumaeus>odysseus|h|Took him in as a beggar|把他当作乞丐收留|ithaca
+R eurycleia>odysseus|h|Knew his scar and kept quiet|认出伤疤却守口如瓶|suitors
+R odysseus>antinous|k|The first arrow|第一支箭|suitors
+R telemachus>odysseus|h|Fought beside him|与他并肩作战|suitors
+R antinous>penelope|e|Tried to force her to marry|逼她改嫁|suitors
+R telegonus>odysseus|k|Without knowing him|不知对方是谁|suitors
+R aeneas>anchises|h|Carried him out of Troy|背他逃出特洛伊|aeneas
+R aeneas>dido|b|Sailed away in secret|悄悄扬帆离去|aeneas
+R hera>aeneas|e|Sent storms against him|降下风暴阻拦他|aeneas
+R polyphemus>galatea|e|Crushed Acis, whom she loved|用巨石砸死她所爱的阿喀斯|cyclops
+R alcinous>medea|h|Refused to hand her over|拒绝将她交出|fleece
+R cerberus>hades|h|Guards his gate|看守他的大门|labours2
+R charon>hades|h|Ferries the dead to him|为他摆渡亡灵|orpheus
+R charybdis>odysseus|e|Swallowed his raft|吞下他的船骸|sirens
+R briseis>patroclus|r|He had been kind to her|他曾善待她|hector
+R apollo>agamemnon|p|Sent a plague over Chryseis|因克律塞伊斯降下瘟疫|wrath
+R hesperides>hera|h|Tend her golden apples|照看她的金苹果|labours2
+R aeneas>achilles|e|Fought him and was saved by Poseidon|与他交战，被波塞冬救走|hector
+R teucer>ajax|h|Fought to have him buried|力争将他安葬|ajax
+R eris>paris|e|Her apple began it all|她的苹果是一切的开端|paris
+R hypnos>zeus|e|Put him to sleep during the war|在战争中使他入睡|hector
+R phobos>ares|h|Drive his chariot|为他驾车|net
+R muses>orpheus|h|Buried him|将他安葬|orpheus
+F erebus+nyx>aether hemera
+F poseidon+->polyphemus proteus
+F poseidon+gaia>antaeus
+F -+phorcys>scylla
+A hermes+->cephalus|Apollodorus 3.14.3; elsewhere he is a son of Deion|阿波罗多洛斯3.14.3；别处又说他是得伊翁之子
+A -+aeolus_h>alcyone|Apollodorus 1.7.3; Ovid makes her the daughter of the wind-keeper|阿波罗多洛斯1.7.3；奥维德说她是风之守护者的女儿
+A -+themis>prometheus|Aeschylus, Prometheus Bound|埃斯库罗斯《被缚的普罗米修斯》
+U zeus+nemesis|f|In the Cypria he chased her in many shapes|《库普里亚》说他化作多种形体追逐她
+U zeus+electra_p|l
+U zeus+taygete|l
+U helios+clymene|l
+U coeus+phoebe|m
+U hyperion+theia|m
+U astraeus+eos|m
+U erebus+nyx|m
+R bellerophon>sarpedon|g|Grandfather and grandson|外祖父与外孙|bellerophon
+R bellerophon>glaucus_l|g|Grandfather and grandson|祖父与孙子|bellerophon
+R lynceus>acrisius|g|Grandfather and grandson|祖父与孙子|danaids
+R lynceus>proetus|g|Grandfather and grandson|祖父与孙子|danaids
+R proetus>acrisius|g|Twin brothers|孪生兄弟|bellerophon
+R minos>aerope|g|Grandfather and granddaughter|祖父与孙女|atreus
+R pylades>agamemnon|g|Nephew and uncle|外甥与舅父|orestes
+R adrastus>eriphyle|g|Brother and sister|兄妹|seven
+R creon_t>jocasta|g|Brother and sister|姐弟|oedipus
+R tyndareus>icarius|g|Brothers|兄弟|helen
+R erechtheus>aegeus|g|Great-grandfather and great-grandson|曾祖父与曾孙|theseusroad
+R daedalus>perdix|g|Uncle and nephew|舅父与外甥|icarus
+R cadmus>pentheus|g|Grandfather and grandson|外祖父与外孙|pentheus
+R autolycus>odysseus|g|Grandfather and grandson|外祖父与外孙|suitors
+R polydectes>danae|e|Tried to force her to marry him|企图逼她成婚|medusa
+R charon>orpheus|h|Carried him over because of his music|因他的音乐而破例渡他过河|orpheus
+F -+myrrha>adonis
+A eos+cephalus>phaethon|Hesiod, Theogony 986–987|赫西俄德《神谱》986–987行

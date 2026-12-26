@@ -1,0 +1,48 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>Greek myths, all connected</title>
+<meta name="description" content="An illustrated reference to Greek mythology in English and Chinese, in the black and orange of Greek vase painting. It links nearly 400 gods, heroes, mortals and monsters by family, love, help and war, and tells 97 myths in full. Fixed tabs hold a zoomable map of everyone, a tappable family view, twelve family trees, a finder that shows how two people are related, a story reader with pop-up cards, and the places where ancient versions differ. Like a Greek gods family tree joined to a mythology handbook.">
+<link rel="stylesheet" href="fonts.css">
+<link rel="stylesheet" href="style.css">
+<!-- what a phone needs to install the page as an app -->
+<link rel="manifest" href="manifest.webmanifest">
+<link rel="apple-touch-icon" href="icons/apple-touch-icon.png">
+<link rel="icon" type="image/png" href="icons/icon-192.png">
+<meta name="apple-mobile-web-app-capable" content="yes">
+<meta name="mobile-web-app-capable" content="yes">
+<meta name="apple-mobile-web-app-title" content="Greek Myths">
+<meta name="apple-mobile-web-app-status-bar-style" content="black">
+<meta name="theme-color" content="#1a120e">
+</head>
+<body>
+<header>
+  <div class="top">
+    <h1 id="h1">Greek myths, all connected</h1>
+    <div class="lang" role="group" aria-label="Language">
+      <button id="l-en" aria-pressed="true">EN</button>
+      <button id="l-zh" aria-pressed="false" lang="zh-Hans">中文</button>
+    </div>
+  </div>
+  <div class="tabs" id="tabs" role="tablist" aria-label="Sections"></div>
+</header>
+<main id="main" tabindex="-1"></main>
+
+<dialog id="dlg" aria-labelledby="d-title">
+  <div class="bar">
+    <button id="d-back"></button>
+    <button id="d-x"></button>
+  </div>
+  <div class="sheet" id="d-body" tabindex="-1"></div>
+  <div class="foot" id="d-foot"></div>
+</dialog>
+
+<script src="data.js"></script>
+<script src="icons.js"></script>
+<script src="ship.js"></script>
+<script src="app.js"></script>
+<script>if("serviceWorker" in navigator)navigator.serviceWorker.register("sw.js").catch(()=>{})</script>
+</body>
+</html>

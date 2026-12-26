@@ -1,0 +1,116 @@
+// Perseus and Heracles line
+acrisius|Acrisius|阿克里西俄斯|Ἀκρίσιος|ro|King who locked up his daughter|囚禁女儿的国王|King of Argos, told that his grandson would kill him. A discus thrown by Perseus made it true.|阿耳戈斯国王，神谕说外孙会杀死他，最后他果然死于珀耳修斯掷出的铁饼。||crown
+perseus|Perseus|珀耳修斯|Περσεύς|he|Slayer of Medusa|斩杀美杜莎的英雄|Son of Zeus and Danae. He beheaded Medusa by looking at her reflection, rescued Andromeda, and founded Mycenae. Unusually for a hero, he stayed happily married.|宙斯与达那厄之子。他借倒影斩下美杜莎的头，救出安德洛墨达，建立迈锡尼。与多数英雄不同，他婚姻美满。||medusa
+polydectes|Polydectes|波吕得克忒斯|Πολυδέκτης|ro|King of Seriphos|塞里福斯国王|He sent Perseus after Medusa's head to get him away from Danae, and was turned to stone.|为霸占达那厄而支使珀耳修斯去取美杜莎的头，最后被化为石头。||stone
+andromeda|Andromeda|安德洛墨达|Ἀνδρομέδα|ro|The princess on the rock|被锁在礁石上的公主|Daughter of the king of Ethiopia, chained out for a sea monster because of her mother's boast.|埃塞俄比亚国王之女，因母亲夸口而被锁在海边献给海怪。||star
+cepheus|Cepheus|刻甫斯|Κηφεύς|ro|King of Ethiopia|埃塞俄比亚国王|Father of Andromeda. He too became a constellation.|安德洛墨达之父，后来也成为星座。||crown
+cassiopeia|Cassiopeia|卡西俄珀亚|Κασσιόπεια|ro|The boastful queen|夸口的王后|She claimed to be more beautiful than the Nereids. As a constellation she spends half the night upside down.|她自称比海仙女更美。作为星座，她有半夜是倒挂着的。||star
+electryon|Electryon|厄勒克特律翁|Ἠλεκτρύων|ro|King of Mycenae|迈锡尼国王|Son of Perseus and father of Alcmene, killed by accident by Amphitryon.|珀耳修斯之子，阿尔克墨涅之父，被安菲特律翁误杀。||crown
+alcaeus|Alcaeus|阿尔开俄斯|Ἀλκαῖος|ro|Grandfather of Heracles|赫拉克勒斯的祖父|Son of Perseus. Heracles was first called Alcides after him.|珀耳修斯之子。赫拉克勒斯最初因他而名为阿尔喀得斯。||crown
+sthenelus|Sthenelus|斯忒涅罗斯|Σθένελος|ro|Father of Eurystheus|欧律斯透斯之父|Son of Perseus. Hera hurried the birth of his son so that he, and not Heracles, would be king.|珀耳修斯之子。赫拉让他的儿子提前出生，好让他而不是赫拉克勒斯为王。||crown
+eurystheus|Eurystheus|欧律斯透斯|Εὐρυσθεύς|ro|The king who gave the labours|下达任务的国王|A timid king with power over the strongest man alive. He hid in a bronze jar when Heracles came home.|一个能命令世上最强者的胆小国王。赫拉克勒斯归来时，他躲进青铜坛子里。||crown
+amphitryon|Amphitryon|安菲特律翁|Ἀμφιτρύων|he|Mortal father of Heracles|赫拉克勒斯的凡人父亲|A general of Thebes. Zeus came to his wife looking exactly like him.|忒拜将领。宙斯曾化作他的模样来到他妻子身边。||shield
+alcmene|Alcmene|阿尔克墨涅|Ἀλκμήνη|ro|Mother of Heracles|赫拉克勒斯之母|Granddaughter of Perseus. Zeus deceived her by taking her husband's shape, and made the night three times as long.|珀耳修斯的孙女。宙斯化作她丈夫的模样欺骗她，并把那一夜延长三倍。||lamp
+heracles|Heracles|赫拉克勒斯|Ἡρακλῆς|he|The greatest hero, who became a god|最伟大的英雄，后成为神|His name means glory of Hera, who hated him. Driven mad by her, he killed his own children, and did twelve labours to make amends. He dies by a poisoned robe and is taken up to Olympus. The Romans called him Hercules.|他的名字意为“赫拉的荣耀”，赫拉却恨他。他被赫拉逼疯，杀死亲生子女，为赎罪完成十二项任务。他死于一件毒袍，后被接上奥林匹斯。罗马人称他为海格力斯。|Hercules|club
+iphicles|Iphicles|伊菲克勒斯|Ἰφικλῆς|he|Heracles' mortal twin|赫拉克勒斯的凡人孪生兄弟|Son of Amphitryon, born one night after Heracles. When snakes came to the cradle, he cried and his brother strangled them.|安菲特律翁之子，比赫拉克勒斯晚一夜出生。蛇爬进摇篮时他大哭，兄弟则把蛇掐死。||shield
+iolaus|Iolaus|伊俄拉俄斯|Ἰόλαος|he|Nephew and charioteer|侄子兼驭手|He burned the Hydra's necks while Heracles cut the heads.|赫拉克勒斯砍下许德拉的头时，由他用火灼烧断颈。||fire
+megara|Megara|墨伽拉|Μεγάρα|ro|First wife of Heracles|赫拉克勒斯的第一任妻子|Daughter of Creon of Thebes. Her children were killed in his madness; in Euripides she dies too.|忒拜国王克瑞翁之女。她的孩子死于赫拉克勒斯发狂之时，在欧里庇得斯笔下她自己也遇害。||tear
+omphale|Omphale|翁法勒|Ὀμφάλη|ro|Queen who bought Heracles|买下赫拉克勒斯的女王|Queen of Lydia, whom Heracles served as a slave as a punishment. Roman writers have them swap clothes.|吕底亚女王。赫拉克勒斯为赎罪在她那里为奴。罗马作家还写两人互换衣装。||crown
+deianira|Deianira|得伊阿尼拉|Δηιάνειρα|ro|Second wife of Heracles|赫拉克勒斯的第二任妻子|Sister of Meleager. She killed her husband by mistake, trying to keep his love.|墨勒阿革洛斯的姐妹。她想挽留丈夫的爱，却误杀了他。||robe
+hyllus|Hyllus|许罗斯|Ὕλλος|he|Eldest son of Heracles and Deianira|赫拉克勒斯与得伊阿尼拉的长子|He led his father to the pyre and married Iole. The Dorian kings claimed descent from him.|他把父亲送上火葬堆，并娶了伊俄勒。多里安诸王自称是他的后代。||fire
+iole|Iole|伊俄勒|Ἰόλη|ro|The captive princess|被俘的公主|Daughter of King Eurytus. Heracles won her in an archery match, was refused, and later took her city.|国王欧律托斯之女。赫拉克勒斯在射箭比赛中赢得她却遭拒，后来攻下她的城。||bow
+hippolyta|Hippolyta|希波吕忒|Ἱππολύτη|he|Queen of the Amazons|亚马逊女王|Daughter of Ares, owner of the belt that Heracles was sent to fetch.|阿瑞斯之女，赫拉克勒斯奉命取她的腰带。||shield
+antiope_a|Antiope the Amazon|安提俄珀（亚马逊）|Ἀντιόπη|he|Mother of Hippolytus|希波吕托斯之母|An Amazon carried off by Theseus. Some writers call her Hippolyta instead.|被忒修斯带走的亚马逊人。有些作家称她为希波吕忒。||shield
+antaeus|Antaeus|安泰俄斯|Ἀνταῖος|mb|The giant who drew strength from Earth|从大地获取力量的巨人|Nobody could beat him while he touched the ground. Heracles lifted him up and crushed him.|只要接触地面就无人能胜他。赫拉克勒斯把他举离地面后勒死。||fist
+telephus|Telephus|忒勒福斯|Τήλεφος|he|Wounded and healed by one spear|被同一支矛所伤又所治|Son of Heracles, king of Mysia. Only rust from the spear of Achilles could heal the wound it had made.|赫拉克勒斯之子，密西亚国王。阿喀琉斯之矛所致的伤，只有这支矛的铁锈才能治好。||spear
+admetus|Admetus|阿德墨托斯|Ἄδμητος|ro|Saved by his wife|因妻子而得救|King of Pherae and a kind master to Apollo, who won him the right to live if someone else would die for him.|斐赖国王，曾善待为他服役的阿波罗。阿波罗为他争得一次机会：只要有人替死，他便可活。||crown
+alcestis|Alcestis|阿尔刻斯提斯|Ἄλκηστις|ro|She died for her husband|替丈夫赴死的妻子|Daughter of Pelias. She took her husband's place in death, and Heracles won her back.|珀利阿斯之女。她代丈夫赴死，后被赫拉克勒斯救回。||torch
+// Bellerophon
+bellerophon|Bellerophon|柏勒洛丰|Βελλεροφῶν|he|Rider of Pegasus|驾驭飞马的英雄|Grandson of Sisyphus. He killed the Chimera, then tried to fly up to Olympus and fell.|西西弗斯之孙。他杀死喀迈拉，后来妄想飞上奥林匹斯而坠落。||pegasus
+proetus|Proetus|普洛托斯|Προῖτος|ro|The king with the sealed letter|写密信的国王|King of Tiryns, twin of Acrisius. He sent Bellerophon away with a letter asking for his death.|梯林斯国王，阿克里西俄斯的孪生兄弟。他让柏勒洛丰带着一封要求处死自己的信上路。||letter
+stheneboea|Stheneboea|斯忒涅玻亚|Σθενέβοια|ro|False accuser|诬告者|Wife of Proetus, called Anteia in Homer. She accused Bellerophon after he refused her.|普洛托斯之妻，荷马称她为安忒亚。她求爱被拒后诬告柏勒洛丰。||letter
+iobates|Iobates|伊俄巴忒斯|Ἰοβάτης|ro|King of Lycia|吕喀亚国王|He set Bellerophon impossible tasks, and gave him his daughter when he survived them.|他给柏勒洛丰布下必死的任务，见他活着回来，便把女儿嫁给他。||crown
+glaucus_c|Glaucus of Corinth|格劳科斯（科林斯）|Γλαῦκος|ro|Father of Bellerophon|柏勒洛丰之父|Son of Sisyphus. His own horses tore him apart at a chariot race.|西西弗斯之子，在战车赛上被自己的马撕碎。||horse
+sarpedon|Sarpedon|萨耳珀冬|Σαρπηδών|he|Lycian prince, son of Zeus|吕喀亚王子，宙斯之子|Grandson of Bellerophon, who fought for Troy. Zeus wept drops of blood when Patroclus killed him. An older Sarpedon is the brother of Minos.|柏勒洛丰的外孙，为特洛伊而战。帕特洛克罗斯杀死他时，宙斯降下血雨。另有一位更早的萨耳珀冬是弥诺斯的兄弟。||spear
+glaucus_l|Glaucus of Lycia|格劳科斯（吕喀亚）|Γλαῦκος|he|He swapped gold armour for bronze|用金甲换铜甲的人|Grandson of Bellerophon. He and Diomedes found that their families were friends and stopped fighting.|柏勒洛丰之孙。他与狄俄墨得斯发现两家是世交，便停止了战斗。||shield
+// Argonauts
+jason|Jason|伊阿宋|Ἰάσων|he|Captain of the Argo|阿耳戈号船长|He sailed for the Golden Fleece to win back his father's throne. He owed his success to Medea and then left her.|他为夺回父亲的王位而去寻找金羊毛。他的成功全靠美狄亚，后来却抛弃了她。||fleece
+aeson|Aeson|埃宋|Αἴσων|ro|Father of Jason|伊阿宋之父|Rightful king of Iolcus, pushed aside by his half-brother Pelias.|伊俄尔科斯的合法国王，被同母异父的兄弟珀利阿斯排挤。||crown
+pelias|Pelias|珀利阿斯|Πελίας|ro|The usurper|篡位者|He sent Jason after the fleece hoping he would die. His own daughters cut him up, tricked by Medea.|他派伊阿宋去取金羊毛，盼他送命。后来他的女儿们中了美狄亚的计，亲手将他肢解。||crown
+neleus|Neleus|涅琉斯|Νηλεύς|ro|King of Pylos|皮洛斯国王|Twin brother of Pelias and father of Nestor.|珀利阿斯的孪生兄弟，涅斯托耳之父。||crown
+tyro|Tyro|堤洛|Τυρώ|ro|Mother of Pelias and Neleus|珀利阿斯与涅琉斯之母|She loved a river god. Poseidon took his shape to lie with her.|她爱慕一位河神，波塞冬便化作河神的模样与她相会。||wave
+cretheus|Cretheus|克瑞透斯|Κρηθεύς|ro|Founder of Iolcus|伊俄尔科斯的建立者|Son of Aeolus, uncle and husband of Tyro.|埃俄罗斯之子，既是堤洛的叔父，也是她的丈夫。||crown
+salmoneus|Salmoneus|萨尔摩纽斯|Σαλμωνεύς|ro|He pretended to be Zeus|假扮宙斯的国王|He drove about dragging bronze pots for thunder and throwing torches for lightning, until the real one struck him.|他驾车拖着铜锅假装雷声，投掷火把假装闪电，直到被真正的雷霆击中。||bolt
+athamas|Athamas|阿塔玛斯|Ἀθάμας|ro|Father of Phrixus and Helle|佛里克索斯与赫勒之父|King in Boeotia, driven mad by Hera.|玻俄提亚国王，被赫拉逼疯。||crown
+nephele_a|Nephele wife of Athamas|涅斐勒（阿塔玛斯之妻）|Νεφέλη|ny|She sent the golden ram|送来金羊的母亲|She saved her children from their stepmother with a flying ram.|她派飞羊把孩子从继母手中救走。||cloud
+phrixus|Phrixus|佛里克索斯|Φρίξος|he|The boy on the golden ram|骑金羊的少年|He reached Colchis, gave the ram to Zeus and its fleece to King Aeetes.|他抵达科尔喀斯，把金羊献给宙斯，羊毛送给国王埃厄忒斯。||fleece
+helle|Helle|赫勒|Ἕλλη|ro|She fell into the Hellespont|坠海的少女|She slipped off the ram over the strait that is still called the Hellespont after her.|她从金羊背上滑落的海峡，至今仍以她命名（赫勒斯滂）。||wave
+ino|Ino|伊诺|Ἰνώ|ro|The jealous stepmother who became a goddess|由恶毒继母变为女神|Daughter of Cadmus. She plotted against her stepchildren, nursed baby Dionysus, leapt into the sea and became Leucothea, who saves Odysseus with her veil.|卡德摩斯之女。她陷害继子女，也哺育过幼年的狄俄尼索斯，后投海成为白女神琉科忒亚，用头巾救过奥德修斯。||wave
+aeetes|Aeetes|埃厄忒斯|Αἰήτης|ro|King of Colchis|科尔喀斯国王|Son of the Sun, brother of Circe and Pasiphae, and keeper of the Golden Fleece.|太阳神之子，喀耳刻与帕西淮的兄弟，金羊毛的主人。||sun
+medea|Medea|美狄亚|Μήδεια|ro|Sorceress of Colchis|科尔喀斯的女巫|Granddaughter of the Sun. She gave up her family for Jason. When he left her she took the worst revenge in Greek myth.|太阳神的孙女。她为伊阿宋舍弃家人，被抛弃后，做出了希腊神话中最可怕的报复。||cauldron
+apsyrtus|Apsyrtus|阿布绪耳托斯|Ἄψυρτος|ro|Medea's murdered brother|美狄亚被杀的兄弟|In one version a small boy cut up by Medea, in another a grown man trapped and killed by Jason.|一说他是被美狄亚肢解的幼童，一说是被伊阿宋诱杀的成年人。||tear
+glauce|Glauce|格劳刻|Γλαύκη|ro|Jason's new bride|伊阿宋的新娘|Princess of Corinth, also called Creusa, killed by a poisoned robe.|科林斯公主，又名克瑞乌萨，死于一件毒袍。||robe
+creon_c|Creon of Corinth|克瑞翁（科林斯）|Κρέων|ro|King of Corinth|科林斯国王|He died holding on to his burning daughter. Not the same man as Creon of Thebes.|抱着燃烧的女儿一同死去。与忒拜的克瑞翁不是同一人。||crown
+phineus|Phineus|菲纽斯|Φινεύς|ro|The blind prophet|盲眼先知|He told the Argonauts how to pass the Clashing Rocks after they freed him from the Harpies.|阿耳戈英雄替他赶走哈耳庇厄，他便告诉他们如何通过撞岩。||eye
+hypsipyle|Hypsipyle|许普西皮勒|Ὑψιπύλη|ro|Queen of Lemnos|利姆诺斯女王|She saved her father when the women of Lemnos killed their men, and had twins by Jason.|利姆诺斯妇女杀死全岛男子时，她救下父亲，后来与伊阿宋生下双胞胎。||crown
+castor|Castor|卡斯托耳|Κάστωρ|he|The mortal twin, tamer of horses|凡人孪生子，驯马者|Brother of Helen. When he was killed, his twin gave up half of his own immortality for him.|海伦的兄弟。他死后，孪生兄弟分出一半永生给他。||horse
+pollux|Pollux|波吕丢刻斯|Πολυδεύκης|he|The immortal twin, boxer|不死的孪生子，拳击手|Polydeuces in Greek. With Castor he forms the constellation Gemini.|希腊名为波吕丢刻斯（罗马名波卢克斯）。他与卡斯托耳组成双子座。|Pollux|star
+hylas|Hylas|许拉斯|Ὕλας|he|The boy the nymphs kept|被仙女留住的少年|Companion of Heracles, pulled into a spring by nymphs. Heracles stayed behind to look for him.|赫拉克勒斯的同伴，被泉中仙女拉入水里。赫拉克勒斯为找他而脱离了船队。||jug
+// Calydon
+oeneus|Oeneus|俄纽斯|Οἰνεύς|ro|King of Calydon|卡吕冬国王|He forgot Artemis at the harvest offering, and she sent the boar.|丰收祭上他忘了阿尔忒弥斯，女神便派来野猪。||grapes
+althaea|Althaea|阿尔泰亚|Ἀλθαία|ro|She burned her son's life|烧掉儿子性命的母亲|Mother of Meleager and Deianira. She chose her brothers over her son.|墨勒阿革洛斯与得伊阿尼拉之母，在兄弟与儿子之间选择了兄弟。||fire
+meleager|Meleager|墨勒阿革洛斯|Μελέαγρος|he|His life was a piece of wood|生命系于一块木柴|He killed the Calydonian boar and gave the prize to Atalanta, which cost him his life.|他杀死卡吕冬野猪，把战利品给了阿塔兰忒，因此丧命。||boar
+atalanta|Atalanta|阿塔兰忒|Ἀταλάντη|he|The fastest runner|跑得最快的女猎手|Left in the wild as a baby and raised by a bear. She beat men at hunting, wrestling and running, until three golden apples slowed her down.|出生即被遗弃，由母熊哺育。她在狩猎、摔跤和赛跑上胜过男子，直到三个金苹果拖慢她的脚步。||bow
+hippomenes|Hippomenes|希波墨涅斯|Ἱππομένης|he|He won the race with apples|用苹果赢得赛跑的人|He won Atalanta with Aphrodite's help and forgot to thank her. Others call him Melanion.|他靠阿佛洛狄忒的帮助赢得阿塔兰忒，却忘了答谢。也有人称他为墨拉尼翁。||apple
+leucippides|Phoebe and Hilaeira|福柏与希莱拉|Λευκιππίδες|ro|Brides taken by the twins|被双子抢走的新娘|Daughters of Leucippus, promised to Idas and Lynceus and carried off by Castor and Pollux.|琉喀波斯之女，原许配给伊达斯与林叩斯，却被卡斯托耳与波吕丢刻斯抢走。||horse
+// Crete and Athens
+agenor|Agenor|阿革诺耳|Ἀγήνωρ|ro|King of Phoenicia|腓尼基国王|Father of Europa and Cadmus. He told his sons not to come home without their sister.|欧罗巴与卡德摩斯之父。他命令儿子们找不到妹妹就不要回家。||crown
+telephassa|Telephassa|忒勒法萨|Τηλέφασσα|ro|Mother of Europa and Cadmus|欧罗巴与卡德摩斯之母|She travelled with Cadmus in search of her daughter and died in Thrace.|她随卡德摩斯寻找女儿，死在色雷斯。||tear
+minos|Minos|弥诺斯|Μίνως|ro|King of Crete|克里特国王|Son of Zeus and Europa, a great lawgiver, but also the owner of the Labyrinth. After death he judges the dead.|宙斯与欧罗巴之子，伟大的立法者，也是迷宫的主人。死后在冥界审判亡灵。||labyrinth
+rhadamanthus|Rhadamanthus|拉达曼托斯|Ῥαδάμανθυς|ro|Just judge of the dead|公正的冥界判官|Brother of Minos, known for his fairness.|弥诺斯的兄弟，以公正闻名。||scales
+pasiphae|Pasiphae|帕西淮|Πασιφάη|ro|Queen of Crete|克里特王后|Daughter of the Sun. Cursed to love a bull for her husband's broken promise, she bore the Minotaur.|太阳神之女。因丈夫背约而受诅咒爱上公牛，生下弥诺陶洛斯。||sun
+androgeus|Androgeus|安德洛革俄斯|Ἀνδρόγεως|ro|His death started the tribute|他的死引来贡品之约|Son of Minos, killed in Attica after winning at the Athenian games.|弥诺斯之子，在雅典赛会获胜后死于阿提卡。||tear
+ariadne|Ariadne|阿里阿德涅|Ἀριάδνη|ro|The girl with the thread|递出线团的公主|She helped Theseus out of the Labyrinth. He left her on Naxos, and Dionysus married her.|她帮助忒修斯走出迷宫，却被遗弃在纳克索斯岛，后来嫁给狄俄尼索斯。||thread
+phaedra|Phaedra|淮德拉|Φαίδρα|ro|She loved her stepson|爱上继子的王后|Sister of Ariadne and wife of Theseus.|阿里阿德涅的妹妹，忒修斯之妻。||letter
+daedalus|Daedalus|代达罗斯|Δαίδαλος|he|The great inventor|伟大的发明家|An Athenian who killed his gifted nephew out of envy, built the Labyrinth, and flew out of it on wings of wax.|雅典人，因嫉妒杀死有才华的外甥。他建造迷宫，又用蜡翼飞出。||wing
+icarus|Icarus|伊卡洛斯|Ἴκαρος|he|He flew too near the sun|飞得离太阳太近的少年|Son of Daedalus. The sea where he fell has his name.|代达罗斯之子。他坠落的海域以他命名。||wing
+perdix|Perdix|珀耳狄克斯|Πέρδιξ|mo|The nephew who became a partridge|化作鹧鸪的外甥|Also called Talos or Calos, inventor of the saw and the compass. Athena turned him into a bird as he fell.|又名塔罗斯或卡罗斯，发明了锯子和圆规。他坠落时，雅典娜把他变成鸟。||bird
+aegeus|Aegeus|埃勾斯|Αἰγεύς|ro|He gave the Aegean its name|爱琴海之名的由来|King of Athens and father of Theseus. He jumped to his death when he saw a black sail.|雅典国王，忒修斯之父。他看到黑帆便跳崖而死。||ship
+aethra|Aethra|埃特拉|Αἴθρα|ro|Mother of Theseus|忒修斯之母|Princess of Troezen. In her old age she was a slave of Helen at Troy, until her grandsons freed her.|特洛曾公主。晚年在特洛伊为海伦为奴，直到孙子们把她救出。||sword
+theseus|Theseus|忒修斯|Θησεύς|he|Hero and king of Athens|雅典的英雄与国王|He cleared the road to Athens, killed the Minotaur, and joined the towns of Attica into one state. He also abandoned Ariadne, kidnapped Helen and cursed his own son.|他肃清通往雅典的道路，杀死弥诺陶洛斯，把阿提卡各镇合为一国。他也抛弃阿里阿德涅、劫走海伦、诅咒亲生儿子。||labyrinth
+hippolytus|Hippolytus|希波吕托斯|Ἱππόλυτος|he|Falsely accused|蒙冤的王子|Son of Theseus and an Amazon, devoted to Artemis. His own horses dragged him to death.|忒修斯与亚马逊人之子，一心侍奉阿尔忒弥斯，被自己的马拖死。||horse
+demophon|Demophon and Acamas|得摩丰与阿卡玛斯|Δημοφῶν, Ἀκάμας|he|Sons of Theseus|忒修斯之子|They fought at Troy and brought their grandmother Aethra home.|他们参加特洛伊战争，并把祖母埃特拉带回家。||sword
+cecrops|Cecrops|刻克洛普斯|Κέκροψ|ro|First king of Athens|雅典首位国王|Born from the earth, half man and half snake. He saw Athena win the city.|由大地所生，半人半蛇。他见证雅典娜赢得这座城。||snake
+erichthonius|Erichthonius|厄里克托尼俄斯|Ἐριχθόνιος|ro|Earth-born king raised by Athena|雅典娜抚养的大地之子|Born from the ground after Hephaestus tried to force himself on Athena and failed. She brought the child up as her own.|赫菲斯托斯企图侵犯雅典娜未遂，大地因此生出这个孩子，雅典娜把他抚养成人。||snake
+pandion|Pandion|潘狄翁|Πανδίων|ro|King of Athens|雅典国王|Father of Procne, Philomela and Erechtheus.|普洛克涅、菲罗墨拉与厄瑞克透斯之父。||crown
+erechtheus|Erechtheus|厄瑞克透斯|Ἐρεχθεύς|ro|King of Athens|雅典国王|He won a war by sacrificing a daughter. Early writers do not separate him clearly from Erichthonius.|他献祭女儿而赢得战争。早期作家并未清楚区分他与厄里克托尼俄斯。||crown
+orithyia|Orithyia|俄瑞堤伊亚|Ὠρείθυια|ro|Carried off by the north wind|被北风抢走的公主|Mother of the winged brothers Zetes and Calais.|长翅膀的兄弟仄忒斯与卡莱斯之母。||wind
+boreads|Zetes and Calais|仄忒斯与卡莱斯|Ζήτης, Κάλαϊς|he|Winged sons of the north wind|北风的双翼之子|Argonauts who chased the Harpies away from Phineus.|阿耳戈英雄，曾把哈耳庇厄从菲纽斯身边赶走。||wing
+creusa_a|Creusa of Athens|克瑞乌萨（雅典）|Κρέουσα|ro|Mother of Ion|伊翁之母|Daughter of Erechtheus, raped by Apollo. She left her baby in a cave and met him again years later at Delphi.|厄瑞克透斯之女，遭阿波罗强暴。她把婴儿留在山洞，多年后在德尔斐与他重逢。||tear
+ion|Ion|伊翁|Ἴων|he|Ancestor of the Ionians|爱奥尼亚人的祖先|A temple boy at Delphi who turned out to be the son of Creusa and Apollo.|德尔斐神庙的少年，原来是克瑞乌萨与阿波罗之子。||lyre
+cephalus|Cephalus|刻法罗斯|Κέφαλος|he|Killer of his own wife by accident|误杀妻子的猎人|A hunter whom Dawn carried off. His magic spear, a gift from Procris, killed her.|被黎明女神掳走的猎人。普洛克里斯送他的神矛最后刺死了她自己。||spear
+procris|Procris|普洛克里斯|Πρόκρις|ro|She hid in the bushes|躲在灌木丛中的妻子|Daughter of Erechtheus. She followed her husband because she feared he had a lover.|厄瑞克透斯之女。她怀疑丈夫有情人而暗中跟随。||spear
+// Thebes
+cadmus|Cadmus|卡德摩斯|Κάδμος|he|Founder of Thebes|忒拜的建立者|A Phoenician prince who killed a dragon, sowed its teeth, and brought the alphabet to Greece.|腓尼基王子，杀死巨龙，播下龙牙，并把字母带到希腊。||serpent
+autonoe|Autonoe|奥托诺厄|Αὐτονόη|ro|Mother of Actaeon|阿克泰翁之母|Daughter of Cadmus. She helped tear Pentheus apart.|卡德摩斯之女，参与撕碎彭透斯。||tear
+agave|Agave|阿高厄|Ἀγαύη|ro|She killed her son in a trance|在迷狂中杀子的母亲|Daughter of Cadmus. She carried home the head of Pentheus believing that it was a lion's.|卡德摩斯之女。她捧着彭透斯的头回家，以为那是狮子的头。||tear
+pentheus|Pentheus|彭透斯|Πενθεύς|ro|The king who refused Dionysus|拒绝酒神的国王|He would not accept his cousin as a god, and was torn apart by his own mother and aunts.|他不承认表兄弟是神，被亲生母亲和姨母们撕碎。||grapes
+echion|Echion|厄喀翁|Ἐχίων|mo|A man grown from dragon teeth|龙牙中长出的人|One of the five Sown Men who survived, and father of Pentheus.|五位幸存的“播种人”之一，彭透斯之父。||spear
+polydorus_t|Polydorus of Thebes|波吕多洛斯（忒拜）|Πολύδωρος|ro|Son of Cadmus|卡德摩斯之子|Through him the kingship passes down to Oedipus.|忒拜王位经由他传到俄狄浦斯。||crown
+labdacus|Labdacus|拉布达科斯|Λάβδακος|ro|King of Thebes|忒拜国王|Grandfather of Oedipus. The whole unlucky family is named after him.|俄狄浦斯的祖父，这个不幸的家族以他为名。||crown
+laius|Laius|拉伊俄斯|Λάιος|ro|Father of Oedipus|俄狄浦斯之父|Told that his son would kill him, he left the baby on a mountain. He had earlier carried off the boy Chrysippus.|神谕说儿子会杀他，他便把婴儿弃于山中。此前他曾劫走少年克律西波斯。||crown
+jocasta|Jocasta|伊俄卡斯忒|Ἰοκάστη|ro|Mother and wife of Oedipus|俄狄浦斯的母亲与妻子|Epicaste in Homer. In Sophocles she sees the truth before her husband does.|荷马称她为厄庇卡斯忒。在索福克勒斯笔下，她比丈夫更早看清真相。||necklace
+oedipus|Oedipus|俄狄浦斯|Οἰδίπους|he|He solved the riddle and not himself|解开谜语却不识自己的人|His name means swollen foot. He killed his father and married his mother without knowing either.|名字意为“肿脚”。他在不知情中杀父娶母。||eye
+antigone|Antigone|安提戈涅|Ἀντιγόνη|ro|She buried her brother|埋葬兄长的女子|She put the law of the gods above the law of the king, and paid with her life.|她把神的律法置于国王的命令之上，为此付出生命。||jug
+ismene|Ismene|伊斯墨涅|Ἰσμήνη|ro|The cautious sister|谨慎的妹妹|She would not help Antigone at first, then tried to share her punishment.|她起初不敢帮助安提戈涅，后来却想与她一同受罚。||jug
+eteocles|Eteocles|厄忒俄克勒斯|Ἐτεοκλῆς|ro|The brother inside the walls|守城的兄弟|He would not give up the throne when his year was over.|一年期满，他却不肯让出王位。||shield
+polynices|Polynices|波吕涅刻斯|Πολυνείκης|ro|The brother outside the walls|攻城的兄弟|He brought a foreign army against his own city.|他带着外国军队攻打自己的城邦。||spear
+creon_t|Creon of Thebes|克瑞翁（忒拜）|Κρέων|ro|The king who forbade the burial|禁止安葬的国王|Brother of Jocasta. He changed his mind one hour too late.|伊俄卡斯忒的兄弟。他醒悟时已晚了一步。||crown
+haemon|Haemon|海蒙|Αἵμων|ro|He loved Antigone|爱着安提戈涅的王子|Son of Creon. He killed himself beside her.|克瑞翁之子，在安提戈涅身旁自尽。||sword
+tiresias|Tiresias|忒瑞西阿斯|Τειρεσίας|he|The blind seer of Thebes|忒拜的盲先知|He lived seven lifetimes, part of it as a woman. Even in Hades he keeps his mind, and Odysseus goes there to ask him the way.|他活了七代，其中一段时间是女人。在冥界他仍保有神智，奥德修斯专程去向他问路。||eye
+adrastus|Adrastus|阿德剌斯托斯|Ἄδραστος|ro|Leader of the Seven|七将之首|King of Argos, the only one of the Seven to come home, thanks to his horse Arion.|阿耳戈斯国王，靠神马阿里翁成为七将中唯一生还者。||horse
+tydeus|Tydeus|堤丢斯|Τυδεύς|he|One of the Seven|七将之一|Father of Diomedes. Athena was about to make him immortal until she saw him eat an enemy's brain.|狄俄墨得斯之父。雅典娜正要赐他永生，却看见他啃食敌人的脑髓。||shield
+capaneus|Capaneus|卡帕纽斯|Καπανεύς|he|Struck down on the ladder|云梯上被雷击的人|One of the Seven. He boasted that not even Zeus could stop him.|七将之一。他夸口连宙斯也挡不住他。||bolt
+amphiaraus|Amphiaraus|安菲阿剌俄斯|Ἀμφιάραος|he|The seer who knew that he would die|明知必死的先知|One of the Seven, sent to war by his bribed wife. The earth opened and swallowed him, chariot and all.|七将之一，被受贿的妻子送上战场。大地裂开，连人带车将他吞没。||spear
+eriphyle|Eriphyle|厄里费勒|Ἐριφύλη|ro|Bribed with the necklace|被项链收买的妻子|Sister of Adrastus. She sold her husband, then her son.|阿德剌斯托斯的姐妹。她先出卖丈夫，又出卖儿子。||necklace
+alcmaeon|Alcmaeon|阿尔克迈翁|Ἀλκμαίων|he|He killed his mother|弑母的儿子|He led the sons of the Seven against Thebes and then avenged his father, and was hunted by the Furies.|他率七将之子攻下忒拜，又为父报仇，被复仇女神追逐。||sword
